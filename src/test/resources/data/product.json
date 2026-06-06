@@ -1,0 +1,26 @@
+{
+  "valid": {
+    "title": "Karate Test Product",
+    "price": 99,
+    "description": "Producto creado por prueba automatizada con Karate",
+    "categoryId": 1,
+    "images": ["https://placeimg.com/640/480/tech"]
+  },
+  "updated": {
+    "title": "Karate Product Updated",
+    "price": 150
+  },
+  "invalid_missing_title": {
+    "price": 50,
+    "description": "Sin titulo",
+    "categoryId": 1,
+    "images": ["https://placeimg.com/640/480/any"]
+  },
+  "invalid_negative_price": {
+    "title": "Precio negativo",
+    "price": -1,
+    "description": "Precio no válido",
+    "categoryId": 1,
+    "images": ["https://placeimg.com/640/480/any"]
+  }
+}

@@ -1,0 +1,3334 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.tablesorter.min.js"></script>
+<script src="js/Chart.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/cucumber.css" type="text/css"/>
+<link rel="stylesheet" href="css/font-awesome.min.css"/>
+<link rel="shortcut icon" href="images/favicon.png"/>
+
+<script>
+$(document).ready(function() {
+    // this will tell tablesorter to try looking for the data-value attribute
+    // if present, it'll sort by that instead
+    // otherwise, it'll sort by the text content of the table cell
+    $("#tablesorter").tablesorter({
+        textAttribute: 'data-value',
+        // ignores the first row of the header, the 'scenario', 'steps', since
+        // sorting those doesn't make sense
+        selectorHeaders: '> thead tr:not(.dont-sort) th',
+        // use a stable sort
+        sortStable: true
+    });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<title>Cucumber Reports  - Tag: @categories</title>
+
+</head>
+<body>
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navigation">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse">
+      <p class="navbar-text navbar-left">Cucumber Report</p>
+      <ul class="nav navbar-nav navbar-right">
+        <li role="presentation" ><a href="overview-features.html">Features</a></li>
+        <li role="presentation" ><a href="overview-tags.html">Tags</a></li>
+        <li role="presentation" ><a href="overview-steps.html">Steps</a></li>
+        <li role="presentation" ><a href="overview-failures.html">Failures</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container-fluid">
+  <div class="col-md-5 col-md-offset-1">
+
+<table class="table table-bordered" id="build-info">
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="info">
+      <td>Prueba Backend QA Platzi</td>
+      <td>05 jun. 2026, 23:31</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+  <div class="col-md-3 col-md-offset-2">
+  </div>
+</div>
+
+
+<div id="report-lead" class="container-fluid">
+  <div class="col-md-10 col-md-offset-1">
+    <h2>Tag Report</h2>
+  </div>
+</div>
+
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <table class="stats-table">
+
+
+<thead>
+  <tr class="header dont-sort">
+      <th></th>
+    <th colspan="6">Steps</th>
+    <th colspan="3">Scenarios</th>
+    <th colspan="2">Features</th>
+  </tr>
+  <tr>
+    <th>Tag</th>
+    <th class="passed">Passed</th>
+    <th class="failed">Failed</th>
+    <th class="skipped">Skipped</th>
+    <th class="pending">Pending</th>
+    <th class="undefined">Undefined</th>
+    <th class="total">Total</th>
+
+    <th class="passed">Passed</th>
+    <th class="failed">Failed</th>
+    <th class="total">Total</th>
+
+    <th>Duration</th>
+    <th>Status</th>
+  </tr>
+</thead>
+
+
+        <tbody>
+        <tr>
+          <td class="tagname">@categories</td>
+          <td      class="passed"    >74</td>
+          <td >0</td>
+          <td >0</td>
+          <td >0</td>
+          <td >0</td>
+          <td class="total">74</td>
+
+          <td  class="passed"    >9</td>
+          <td >0</td>
+          <td class="total">9</td>
+
+          <td class="duration" data-value="17517731400">17.517</td>
+          <td class="passed">Passed</td>
+        </tr>
+        </tbody>
+
+      </table>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-1 col-md-offset-10">
+      <i class="fa fa-chevron-circle-down fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('show')"></i>
+      <i class="fa fa-chevron-circle-up fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('hide')"></i>
+    </div>
+  </div>
+</div>
+
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <div class="elements">
+
+
+<div class="element">
+    <div class="indention">
+      <b>Feature:</b>
+      <a href="report-feature_3143201188.html">features/categories/categories.feature</a>
+    </div>
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2149492501.html">@get</a>
+       <a href="report-tag_4089311534.html">@smoke</a>
+       <a href="report-tag_108263003.html">@categories</a>
+</div>
+
+
+  <span class="lead-duration duration">2.641</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-1">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">listar todas las categorias y ver que sea un array</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-1" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-2">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-2" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/categories'</span>
+
+  <span class="lead-duration duration">0.005</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method GET</span>
+
+  <span class="lead-duration duration">2.293</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-3">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-3" class="collapse collapsable-details">
+        <pre>23:31:21.405 request:
+1 &gt; GET https://api.escuelajs.co/api/v1/categories
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+23:31:22.634 response time in milliseconds: 1215
+1 &lt; 200
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 2721
+1 &lt; Content-Security-Policy: script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;img-src 'self' data: https://cdn.jsdelivr.net;default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:31:22 GMT
+1 &lt; Etag: W/&quot;aa1-iifcZ+HCF8Vu7d1EStL3/CR+92I&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=3FfLzjfSnAaytzvnqrWZj7qBRhVlcx1AIjuOzsaOO28%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780720282&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=3FfLzjfSnAaytzvnqrWZj7qBRhVlcx1AIjuOzsaOO28%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780720282&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+[{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Notebooks y Computadoras&quot;,&quot;slug&quot;:&quot;notebooks-y-computadoras&quot;,&quot;image&quot;:&quot;https://noticias.bidcom.com.ar/wp-content/uploads/2022/08/notebook-dell.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:59.000Z&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Audio y Sonido&quot;,&quot;slug&quot;:&quot;audio-y-sonido&quot;,&quot;image&quot;:&quot;https://promart.vteximg.com.br/arquivos/audifonos-bose-1.jpg?v=638097811865670000&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:36.000Z&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;Consolas y Videojuegos&quot;,&quot;slug&quot;:&quot;consolas-y-videojuegos&quot;,&quot;image&quot;:&quot;https://i.blogs.es/f16b7c/xbox-ps5-nintendo-switch/1366_2000.jpeg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:53.000Z&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;Monitores&quot;,&quot;slug&quot;:&quot;monitores&quot;,&quot;image&quot;:&quot;https://img.global.news.samsung.com/co/wp-content/uploads/2021/07/Photo-Samsung-Launches-New-High-Resolution-2021-Monitor-Lineup-3-704x334.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:29:44.000Z&quot;},{&quot;id&quot;:6,&quot;name&quot;:&quot;cuero&quot;,&quot;slug&quot;:&quot;cuero&quot;,&quot;image&quot;:&quot;https://lederhd.com/productos/cuero-vacuno-para-tapiceria-y-marroquineria/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;},{&quot;id&quot;:7,&quot;name&quot;:&quot;string&quot;,&quot;slug&quot;:&quot;string&quot;,&quot;image&quot;:&quot;https://pravatar.cc/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;C&aacute;maras de seguridad &quot;,&quot;slug&quot;:&quot;camaras-de-seguridad&quot;,&quot;image&quot;:&quot;https://sjss.com.mx/wp-content/uploads/2024/11/como-eleguir-camaras-de-seguridad.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;},{&quot;id&quot;:13,&quot;name&quot;:&quot;Fundas&quot;,&quot;slug&quot;:&quot;fundas&quot;,&quot;image&quot;:&quot;https://acdn-us.mitiendanube.com/stores/078/254/products/4d1491fe-6206-4181-92a0-8960e1bb6a901-2ea819427e3a3e7c4016568776399825-1024-1024.webp&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;},{&quot;id&quot;:32,&quot;name&quot;:&quot;Teclados&quot;,&quot;slug&quot;:&quot;teclados&quot;,&quot;image&quot;:&quot;https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAUV9p7uXOkrGnbmFd1B4zdYKoDdfwHvk5qA&amp;s&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;},{&quot;id&quot;:34,&quot;name&quot;:&quot;Cat QA 1780719958973&quot;,&quot;slug&quot;:&quot;cat-qa-1780719958973&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;},{&quot;id&quot;:35,&quot;name&quot;:&quot;Cat Upd 1780719959242&quot;,&quot;slug&quot;:&quot;cat-upd-1780719959242&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:26:01.000Z&quot;}]
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 200</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response == '#[]'</span>
+
+  <span class="lead-duration duration">0.156</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">assert response.length &gt; 0</span>
+
+  <span class="lead-duration duration">0.131</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response[0].id == '#number'</span>
+
+  <span class="lead-duration duration">0.019</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response[0].name == '#string'</span>
+
+  <span class="lead-duration duration">0.005</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response[0].image == '#string'</span>
+
+  <span class="lead-duration duration">0.029</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+    <div class="indention">
+      <b>Feature:</b>
+      <a href="report-feature_3143201188.html">features/categories/categories.feature</a>
+    </div>
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2149492501.html">@get</a>
+       <a href="report-tag_108263003.html">@categories</a>
+</div>
+
+
+  <span class="lead-duration duration">2.751</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-4">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">buscar categoria por id y validar su schema</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-4" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-5">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-5" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/categories'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method GET</span>
+
+  <span class="lead-duration duration">2.321</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-6">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-6" class="collapse collapsable-details">
+        <pre>23:31:21.408 request:
+1 &gt; GET https://api.escuelajs.co/api/v1/categories
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+23:31:22.668 response time in milliseconds: 1212
+1 &lt; 200
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 2721
+1 &lt; Content-Security-Policy: script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;img-src 'self' data: https://cdn.jsdelivr.net;default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:31:22 GMT
+1 &lt; Etag: W/&quot;aa1-iifcZ+HCF8Vu7d1EStL3/CR+92I&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=3FfLzjfSnAaytzvnqrWZj7qBRhVlcx1AIjuOzsaOO28%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780720282&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=3FfLzjfSnAaytzvnqrWZj7qBRhVlcx1AIjuOzsaOO28%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780720282&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+[{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Notebooks y Computadoras&quot;,&quot;slug&quot;:&quot;notebooks-y-computadoras&quot;,&quot;image&quot;:&quot;https://noticias.bidcom.com.ar/wp-content/uploads/2022/08/notebook-dell.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:59.000Z&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Audio y Sonido&quot;,&quot;slug&quot;:&quot;audio-y-sonido&quot;,&quot;image&quot;:&quot;https://promart.vteximg.com.br/arquivos/audifonos-bose-1.jpg?v=638097811865670000&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:36.000Z&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;Consolas y Videojuegos&quot;,&quot;slug&quot;:&quot;consolas-y-videojuegos&quot;,&quot;image&quot;:&quot;https://i.blogs.es/f16b7c/xbox-ps5-nintendo-switch/1366_2000.jpeg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:53.000Z&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;Monitores&quot;,&quot;slug&quot;:&quot;monitores&quot;,&quot;image&quot;:&quot;https://img.global.news.samsung.com/co/wp-content/uploads/2021/07/Photo-Samsung-Launches-New-High-Resolution-2021-Monitor-Lineup-3-704x334.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:29:44.000Z&quot;},{&quot;id&quot;:6,&quot;name&quot;:&quot;cuero&quot;,&quot;slug&quot;:&quot;cuero&quot;,&quot;image&quot;:&quot;https://lederhd.com/productos/cuero-vacuno-para-tapiceria-y-marroquineria/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;},{&quot;id&quot;:7,&quot;name&quot;:&quot;string&quot;,&quot;slug&quot;:&quot;string&quot;,&quot;image&quot;:&quot;https://pravatar.cc/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;C&aacute;maras de seguridad &quot;,&quot;slug&quot;:&quot;camaras-de-seguridad&quot;,&quot;image&quot;:&quot;https://sjss.com.mx/wp-content/uploads/2024/11/como-eleguir-camaras-de-seguridad.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;},{&quot;id&quot;:13,&quot;name&quot;:&quot;Fundas&quot;,&quot;slug&quot;:&quot;fundas&quot;,&quot;image&quot;:&quot;https://acdn-us.mitiendanube.com/stores/078/254/products/4d1491fe-6206-4181-92a0-8960e1bb6a901-2ea819427e3a3e7c4016568776399825-1024-1024.webp&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;},{&quot;id&quot;:32,&quot;name&quot;:&quot;Teclados&quot;,&quot;slug&quot;:&quot;teclados&quot;,&quot;image&quot;:&quot;https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAUV9p7uXOkrGnbmFd1B4zdYKoDdfwHvk5qA&amp;s&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;},{&quot;id&quot;:34,&quot;name&quot;:&quot;Cat QA 1780719958973&quot;,&quot;slug&quot;:&quot;cat-qa-1780719958973&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;},{&quot;id&quot;:35,&quot;name&quot;:&quot;Cat Upd 1780719959242&quot;,&quot;slug&quot;:&quot;cat-upd-1780719959242&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:26:01.000Z&quot;}]
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 200</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def catId = response[0].id</span>
+
+  <span class="lead-duration duration">0.043</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/categories/' + catId</span>
+
+  <span class="lead-duration duration">0.042</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method GET</span>
+
+  <span class="lead-duration duration">0.336</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-7">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-7" class="collapse collapsable-details">
+        <pre>23:31:22.802 request:
+2 &gt; GET https://api.escuelajs.co/api/v1/categories/1
+2 &gt; Host: api.escuelajs.co
+2 &gt; Connection: Keep-Alive
+2 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+2 &gt; Accept-Encoding: gzip,deflate
+
+
+23:31:23.132 response time in milliseconds: 328
+2 &lt; 200
+2 &lt; Access-Control-Allow-Origin: *
+2 &lt; Content-Length: 253
+2 &lt; Content-Security-Policy: script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;img-src 'self' data: https://cdn.jsdelivr.net;default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+2 &lt; Content-Type: application/json; charset=utf-8
+2 &lt; Cross-Origin-Opener-Policy: same-origin
+2 &lt; Cross-Origin-Resource-Policy: same-origin
+2 &lt; Date: Sat, 06 Jun 2026 04:31:23 GMT
+2 &lt; Etag: W/&quot;fd-IOwoxXywEik4sglYiZcAv9lTMk4&quot;
+2 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+2 &lt; Origin-Agent-Cluster: ?1
+2 &lt; Referrer-Policy: no-referrer
+2 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=sMSFU6PI6eXN7KJydGVPq2obssDl6S8r6r3vkM4Y1i0%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780720283&quot;}],&quot;max_age&quot;:3600}
+2 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=sMSFU6PI6eXN7KJydGVPq2obssDl6S8r6r3vkM4Y1i0%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780720283&quot;
+2 &lt; Server: Heroku
+2 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+2 &lt; Via: 1.1 heroku-router
+2 &lt; X-Content-Type-Options: nosniff
+2 &lt; X-Dns-Prefetch-Control: off
+2 &lt; X-Download-Options: noopen
+2 &lt; X-Frame-Options: SAMEORIGIN
+2 &lt; X-Permitted-Cross-Domain-Policies: none
+2 &lt; X-Xss-Protection: 0
+{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 200</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response == categorySchema</span>
+
+  <span class="lead-duration duration">0.002</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response.id == catId</span>
+
+  <span class="lead-duration duration">0.002</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response.name == '#string'</span>
+
+  <span class="lead-duration duration">0.001</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+    <div class="indention">
+      <b>Feature:</b>
+      <a href="report-feature_3143201188.html">features/categories/categories.feature</a>
+    </div>
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2149492501.html">@get</a>
+       <a href="report-tag_108263003.html">@categories</a>
+</div>
+
+
+  <span class="lead-duration duration">2.637</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-8">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">validar que el content type sea application json</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-8" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-9">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-9" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/categories'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method GET</span>
+
+  <span class="lead-duration duration">2.632</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-10">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-10" class="collapse collapsable-details">
+        <pre>23:31:21.403 request:
+1 &gt; GET https://api.escuelajs.co/api/v1/categories
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+23:31:23.018 response time in milliseconds: 1613
+1 &lt; 200
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 2721
+1 &lt; Content-Security-Policy: script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;img-src 'self' data: https://cdn.jsdelivr.net;default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:31:23 GMT
+1 &lt; Etag: W/&quot;aa1-iifcZ+HCF8Vu7d1EStL3/CR+92I&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=sMSFU6PI6eXN7KJydGVPq2obssDl6S8r6r3vkM4Y1i0%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780720283&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=sMSFU6PI6eXN7KJydGVPq2obssDl6S8r6r3vkM4Y1i0%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780720283&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+[{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Notebooks y Computadoras&quot;,&quot;slug&quot;:&quot;notebooks-y-computadoras&quot;,&quot;image&quot;:&quot;https://noticias.bidcom.com.ar/wp-content/uploads/2022/08/notebook-dell.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:59.000Z&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Audio y Sonido&quot;,&quot;slug&quot;:&quot;audio-y-sonido&quot;,&quot;image&quot;:&quot;https://promart.vteximg.com.br/arquivos/audifonos-bose-1.jpg?v=638097811865670000&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:36.000Z&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;Consolas y Videojuegos&quot;,&quot;slug&quot;:&quot;consolas-y-videojuegos&quot;,&quot;image&quot;:&quot;https://i.blogs.es/f16b7c/xbox-ps5-nintendo-switch/1366_2000.jpeg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:53.000Z&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;Monitores&quot;,&quot;slug&quot;:&quot;monitores&quot;,&quot;image&quot;:&quot;https://img.global.news.samsung.com/co/wp-content/uploads/2021/07/Photo-Samsung-Launches-New-High-Resolution-2021-Monitor-Lineup-3-704x334.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:29:44.000Z&quot;},{&quot;id&quot;:6,&quot;name&quot;:&quot;cuero&quot;,&quot;slug&quot;:&quot;cuero&quot;,&quot;image&quot;:&quot;https://lederhd.com/productos/cuero-vacuno-para-tapiceria-y-marroquineria/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;},{&quot;id&quot;:7,&quot;name&quot;:&quot;string&quot;,&quot;slug&quot;:&quot;string&quot;,&quot;image&quot;:&quot;https://pravatar.cc/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;C&aacute;maras de seguridad &quot;,&quot;slug&quot;:&quot;camaras-de-seguridad&quot;,&quot;image&quot;:&quot;https://sjss.com.mx/wp-content/uploads/2024/11/como-eleguir-camaras-de-seguridad.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;},{&quot;id&quot;:13,&quot;name&quot;:&quot;Fundas&quot;,&quot;slug&quot;:&quot;fundas&quot;,&quot;image&quot;:&quot;https://acdn-us.mitiendanube.com/stores/078/254/products/4d1491fe-6206-4181-92a0-8960e1bb6a901-2ea819427e3a3e7c4016568776399825-1024-1024.webp&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;},{&quot;id&quot;:32,&quot;name&quot;:&quot;Teclados&quot;,&quot;slug&quot;:&quot;teclados&quot;,&quot;image&quot;:&quot;https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAUV9p7uXOkrGnbmFd1B4zdYKoDdfwHvk5qA&amp;s&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;},{&quot;id&quot;:34,&quot;name&quot;:&quot;Cat QA 1780719958973&quot;,&quot;slug&quot;:&quot;cat-qa-1780719958973&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;},{&quot;id&quot;:35,&quot;name&quot;:&quot;Cat Upd 1780719959242&quot;,&quot;slug&quot;:&quot;cat-upd-1780719959242&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:26:01.000Z&quot;}]
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 200</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match responseHeaders['Content-Type'][0] contains 'application/json'</span>
+
+  <span class="lead-duration duration">0.004</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+    <div class="indention">
+      <b>Feature:</b>
+      <a href="report-feature_3143201188.html">features/categories/categories.feature</a>
+    </div>
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2149492501.html">@get</a>
+       <a href="report-tag_108263003.html">@categories</a>
+</div>
+
+
+  <span class="lead-duration duration">2.955</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-11">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">ver productos de una categoria puntual</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-11" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-12">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-12" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/categories'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method GET</span>
+
+  <span class="lead-duration duration">2.334</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-13">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-13" class="collapse collapsable-details">
+        <pre>23:31:21.409 request:
+1 &gt; GET https://api.escuelajs.co/api/v1/categories
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+23:31:22.729 response time in milliseconds: 1315
+1 &lt; 200
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 2721
+1 &lt; Content-Security-Policy: script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;img-src 'self' data: https://cdn.jsdelivr.net;default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:31:22 GMT
+1 &lt; Etag: W/&quot;aa1-iifcZ+HCF8Vu7d1EStL3/CR+92I&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=3FfLzjfSnAaytzvnqrWZj7qBRhVlcx1AIjuOzsaOO28%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780720282&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=3FfLzjfSnAaytzvnqrWZj7qBRhVlcx1AIjuOzsaOO28%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780720282&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+[{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Notebooks y Computadoras&quot;,&quot;slug&quot;:&quot;notebooks-y-computadoras&quot;,&quot;image&quot;:&quot;https://noticias.bidcom.com.ar/wp-content/uploads/2022/08/notebook-dell.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:59.000Z&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Audio y Sonido&quot;,&quot;slug&quot;:&quot;audio-y-sonido&quot;,&quot;image&quot;:&quot;https://promart.vteximg.com.br/arquivos/audifonos-bose-1.jpg?v=638097811865670000&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:36.000Z&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;Consolas y Videojuegos&quot;,&quot;slug&quot;:&quot;consolas-y-videojuegos&quot;,&quot;image&quot;:&quot;https://i.blogs.es/f16b7c/xbox-ps5-nintendo-switch/1366_2000.jpeg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:53.000Z&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;Monitores&quot;,&quot;slug&quot;:&quot;monitores&quot;,&quot;image&quot;:&quot;https://img.global.news.samsung.com/co/wp-content/uploads/2021/07/Photo-Samsung-Launches-New-High-Resolution-2021-Monitor-Lineup-3-704x334.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:29:44.000Z&quot;},{&quot;id&quot;:6,&quot;name&quot;:&quot;cuero&quot;,&quot;slug&quot;:&quot;cuero&quot;,&quot;image&quot;:&quot;https://lederhd.com/productos/cuero-vacuno-para-tapiceria-y-marroquineria/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;},{&quot;id&quot;:7,&quot;name&quot;:&quot;string&quot;,&quot;slug&quot;:&quot;string&quot;,&quot;image&quot;:&quot;https://pravatar.cc/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;C&aacute;maras de seguridad &quot;,&quot;slug&quot;:&quot;camaras-de-seguridad&quot;,&quot;image&quot;:&quot;https://sjss.com.mx/wp-content/uploads/2024/11/como-eleguir-camaras-de-seguridad.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;},{&quot;id&quot;:13,&quot;name&quot;:&quot;Fundas&quot;,&quot;slug&quot;:&quot;fundas&quot;,&quot;image&quot;:&quot;https://acdn-us.mitiendanube.com/stores/078/254/products/4d1491fe-6206-4181-92a0-8960e1bb6a901-2ea819427e3a3e7c4016568776399825-1024-1024.webp&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;},{&quot;id&quot;:32,&quot;name&quot;:&quot;Teclados&quot;,&quot;slug&quot;:&quot;teclados&quot;,&quot;image&quot;:&quot;https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAUV9p7uXOkrGnbmFd1B4zdYKoDdfwHvk5qA&amp;s&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;},{&quot;id&quot;:34,&quot;name&quot;:&quot;Cat QA 1780719958973&quot;,&quot;slug&quot;:&quot;cat-qa-1780719958973&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;},{&quot;id&quot;:35,&quot;name&quot;:&quot;Cat Upd 1780719959242&quot;,&quot;slug&quot;:&quot;cat-upd-1780719959242&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:26:01.000Z&quot;}]
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 200</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def catId = response[0].id</span>
+
+  <span class="lead-duration duration">0.003</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/categories/' + catId + '/products'</span>
+
+  <span class="lead-duration duration">0.066</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method GET</span>
+
+  <span class="lead-duration duration">0.548</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-14">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-14" class="collapse collapsable-details">
+        <pre>23:31:22.808 request:
+2 &gt; GET https://api.escuelajs.co/api/v1/categories/1/products
+2 &gt; Host: api.escuelajs.co
+2 &gt; Connection: Keep-Alive
+2 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+2 &gt; Accept-Encoding: gzip,deflate
+
+
+23:31:23.340 response time in milliseconds: 516
+2 &lt; 200
+2 &lt; Access-Control-Allow-Origin: *
+2 &lt; Content-Length: 19432
+2 &lt; Content-Security-Policy: script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;img-src 'self' data: https://cdn.jsdelivr.net;default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+2 &lt; Content-Type: application/json; charset=utf-8
+2 &lt; Cross-Origin-Opener-Policy: same-origin
+2 &lt; Cross-Origin-Resource-Policy: same-origin
+2 &lt; Date: Sat, 06 Jun 2026 04:31:23 GMT
+2 &lt; Etag: W/&quot;4be8-2bANDgsStnct9+XbhIW8zxxEP9U&quot;
+2 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+2 &lt; Origin-Agent-Cluster: ?1
+2 &lt; Referrer-Policy: no-referrer
+2 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=sMSFU6PI6eXN7KJydGVPq2obssDl6S8r6r3vkM4Y1i0%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780720283&quot;}],&quot;max_age&quot;:3600}
+2 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=sMSFU6PI6eXN7KJydGVPq2obssDl6S8r6r3vkM4Y1i0%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780720283&quot;
+2 &lt; Server: Heroku
+2 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+2 &lt; Via: 1.1 heroku-router
+2 &lt; X-Content-Type-Options: nosniff
+2 &lt; X-Dns-Prefetch-Control: off
+2 &lt; X-Download-Options: noopen
+2 &lt; X-Frame-Options: SAMEORIGIN
+2 &lt; X-Permitted-Cross-Domain-Policies: none
+2 &lt; X-Xss-Protection: 0
+[{&quot;id&quot;:2,&quot;title&quot;:&quot;Classic Red Pullover Hoodie&quot;,&quot;slug&quot;:&quot;classic-red-pullover-hoodie&quot;,&quot;price&quot;:10,&quot;description&quot;:&quot;Elevate your casual wardrobe with our Classic Red Pullover Hoodie. Crafted with a soft cotton blend for ultimate comfort, this vibrant red hoodie features a kangaroo pocket, adjustable drawstring hood, and ribbed cuffs for a snug fit. The timeless design ensures easy pairing with jeans or joggers for a relaxed yet stylish look, making it a versatile addition to your everyday attire.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/1twoaDy.jpeg&quot;,&quot;https://i.imgur.com/FDwQgLy.jpeg&quot;,&quot;https://i.imgur.com/kg1ZhhH.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:3,&quot;title&quot;:&quot;Classic Heather Gray Hoodie&quot;,&quot;slug&quot;:&quot;classic-heather-gray-hoodie&quot;,&quot;price&quot;:69,&quot;description&quot;:&quot;Stay cozy and stylish with our Classic Heather Gray Hoodie. Crafted from soft, durable fabric, it features a kangaroo pocket, adjustable drawstring hood, and ribbed cuffs. Perfect for a casual day out or a relaxing evening in, this hoodie is a versatile addition to any wardrobe.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/cHddUCu.jpeg&quot;,&quot;https://i.imgur.com/CFOjAgK.jpeg&quot;,&quot;https://i.imgur.com/wbIMMme.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:4,&quot;title&quot;:&quot;Classic Grey Hooded Sweatshirt&quot;,&quot;slug&quot;:&quot;classic-grey-hooded-sweatshirt&quot;,&quot;price&quot;:90,&quot;description&quot;:&quot;Elevate your casual wear with our Classic Grey Hooded Sweatshirt. Made from a soft cotton blend, this hoodie features a front kangaroo pocket, an adjustable drawstring hood, and ribbed cuffs for a snug fit. Perfect for those chilly evenings or lazy weekends, it pairs effortlessly with your favorite jeans or joggers.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/R2PN9Wq.jpeg&quot;,&quot;https://i.imgur.com/IvxMPFr.jpeg&quot;,&quot;https://i.imgur.com/7eW9nXP.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:5,&quot;title&quot;:&quot;Classic Black Hooded Sweatshirt&quot;,&quot;slug&quot;:&quot;classic-black-hooded-sweatshirt&quot;,&quot;price&quot;:79,&quot;description&quot;:&quot;Elevate your casual wardrobe with our Classic Black Hooded Sweatshirt. Made from high-quality, soft fabric that ensures comfort and durability, this hoodie features a spacious kangaroo pocket and an adjustable drawstring hood. Its versatile design makes it perfect for a relaxed day at home or a casual outing.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/cSytoSD.jpeg&quot;,&quot;https://i.imgur.com/WwKucXb.jpeg&quot;,&quot;https://i.imgur.com/cE2Dxh9.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:6,&quot;title&quot;:&quot;Classic Comfort Fit Joggers&quot;,&quot;slug&quot;:&quot;classic-comfort-fit-joggers&quot;,&quot;price&quot;:25,&quot;description&quot;:&quot;Discover the perfect blend of style and comfort with our Classic Comfort Fit Joggers. These versatile black joggers feature a soft elastic waistband with an adjustable drawstring, two side pockets, and ribbed ankle cuffs for a secure fit. Made from a lightweight and durable fabric, they are ideal for both active days and relaxed lounging.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/ZKGofuB.jpeg&quot;,&quot;https://i.imgur.com/GJi73H0.jpeg&quot;,&quot;https://i.imgur.com/633Fqrz.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:7,&quot;title&quot;:&quot;Classic Comfort Drawstring Joggers&quot;,&quot;slug&quot;:&quot;classic-comfort-drawstring-joggers&quot;,&quot;price&quot;:79,&quot;description&quot;:&quot;Experience the perfect blend of comfort and style with our Classic Comfort Drawstring Joggers. Designed for a relaxed fit, these joggers feature a soft, stretchable fabric, convenient side pockets, and an adjustable drawstring waist with elegant gold-tipped detailing. Ideal for lounging or running errands, these pants will quickly become your go-to for effortless, casual wear.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/mp3rUty.jpeg&quot;,&quot;https://i.imgur.com/JQRGIc2.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:8,&quot;title&quot;:&quot;Classic Red Jogger Sweatpants&quot;,&quot;slug&quot;:&quot;classic-red-jogger-sweatpants&quot;,&quot;price&quot;:98,&quot;description&quot;:&quot;Experience ultimate comfort with our red jogger sweatpants, perfect for both workout sessions and lounging around the house. Made with soft, durable fabric, these joggers feature a snug waistband, adjustable drawstring, and practical side pockets for functionality. Their tapered design and elastic cuffs offer a modern fit that keeps you looking stylish on the go.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/9LFjwpI.jpeg&quot;,&quot;https://i.imgur.com/vzrTgUR.jpeg&quot;,&quot;https://i.imgur.com/p5NdI6n.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:9,&quot;title&quot;:&quot;Classic Navy Blue Baseball Cap&quot;,&quot;slug&quot;:&quot;classic-navy-blue-baseball-cap&quot;,&quot;price&quot;:61,&quot;description&quot;:&quot;Step out in style with this sleek navy blue baseball cap. Crafted from durable material, it features a smooth, structured design and an adjustable strap for the perfect fit. Protect your eyes from the sun and complement your casual looks with this versatile and timeless accessory.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/R3iobJA.jpeg&quot;,&quot;https://i.imgur.com/Wv2KTsf.jpeg&quot;,&quot;https://i.imgur.com/76HAxcA.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:10,&quot;title&quot;:&quot;Classic Blue Baseball Cap&quot;,&quot;slug&quot;:&quot;classic-blue-baseball-cap&quot;,&quot;price&quot;:86,&quot;description&quot;:&quot;Top off your casual look with our Classic Blue Baseball Cap, made from high-quality materials for lasting comfort. Featuring a timeless six-panel design with a pre-curved visor, this adjustable cap offers both style and practicality for everyday wear.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/wXuQ7bm.jpeg&quot;,&quot;https://i.imgur.com/BZrIEmb.jpeg&quot;,&quot;https://i.imgur.com/KcT6BE0.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:11,&quot;title&quot;:&quot;Classic Red Baseball Cap&quot;,&quot;slug&quot;:&quot;classic-red-baseball-cap&quot;,&quot;price&quot;:35,&quot;description&quot;:&quot;Elevate your casual wardrobe with this timeless red baseball cap. Crafted from durable fabric, it features a comfortable fit with an adjustable strap at the back, ensuring one size fits all. Perfect for sunny days or adding a sporty touch to your outfit.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/cBuLvBi.jpeg&quot;,&quot;https://i.imgur.com/N1GkCIR.jpeg&quot;,&quot;https://i.imgur.com/kKc9A5p.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:12,&quot;title&quot;:&quot;Classic Black Baseball Cap&quot;,&quot;slug&quot;:&quot;classic-black-baseball-cap&quot;,&quot;price&quot;:58,&quot;description&quot;:&quot;Elevate your casual wear with this timeless black baseball cap. Made with high-quality, breathable fabric, it features an adjustable strap for the perfect fit. Whether you&rsquo;re out for a jog or just running errands, this cap adds a touch of style to any outfit.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/KeqG6r4.jpeg&quot;,&quot;https://i.imgur.com/xGQOw3p.jpeg&quot;,&quot;https://i.imgur.com/oO5OUjb.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:13,&quot;title&quot;:&quot;Classic Olive Chino Shorts&quot;,&quot;slug&quot;:&quot;classic-olive-chino-shorts&quot;,&quot;price&quot;:84,&quot;description&quot;:&quot;Elevate your casual wardrobe with these classic olive chino shorts. Designed for comfort and versatility, they feature a smooth waistband, practical pockets, and a tailored fit that makes them perfect for both relaxed weekends and smart-casual occasions. The durable fabric ensures they hold up throughout your daily activities while maintaining a stylish look.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/UsFIvYs.jpeg&quot;,&quot;https://i.imgur.com/YIq57b6.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:14,&quot;title&quot;:&quot;Classic High-Waisted Athletic Shorts&quot;,&quot;slug&quot;:&quot;classic-high-waisted-athletic-shorts&quot;,&quot;price&quot;:43,&quot;description&quot;:&quot;Stay comfortable and stylish with our Classic High-Waisted Athletic Shorts. Designed for optimal movement and versatility, these shorts are a must-have for your workout wardrobe. Featuring a figure-flattering high waist, breathable fabric, and a secure fit that ensures they stay in place during any activity, these shorts are perfect for the gym, running, or even just casual wear.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/eGOUveI.jpeg&quot;,&quot;https://i.imgur.com/UcsGO7E.jpeg&quot;,&quot;https://i.imgur.com/NLn4e7S.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:15,&quot;title&quot;:&quot;Classic White Crew Neck T-Shirt&quot;,&quot;slug&quot;:&quot;classic-white-crew-neck-t-shirt&quot;,&quot;price&quot;:39,&quot;description&quot;:&quot;Elevate your basics with this versatile white crew neck tee. Made from a soft, breathable cotton blend, it offers both comfort and durability. Its sleek, timeless design ensures it pairs well with virtually any outfit. Ideal for layering or wearing on its own, this t-shirt is a must-have staple for every wardrobe.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/axsyGpD.jpeg&quot;,&quot;https://i.imgur.com/T8oq9X2.jpeg&quot;,&quot;https://i.imgur.com/J6MinJn.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:16,&quot;title&quot;:&quot;Classic White Tee - Timeless Style and Comfort&quot;,&quot;slug&quot;:&quot;classic-white-tee-timeless-style-and-comfort&quot;,&quot;price&quot;:73,&quot;description&quot;:&quot;Elevate your everyday wardrobe with our Classic White Tee. Crafted from premium soft cotton material, this versatile t-shirt combines comfort with durability, perfect for daily wear. Featuring a relaxed, unisex fit that flatters every body type, it's a staple piece for any casual ensemble. Easy to care for and machine washable, this white tee retains its shape and softness wash after wash. Pair it with your favorite jeans or layer it under a jacket for a smart look.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/Y54Bt8J.jpeg&quot;,&quot;https://i.imgur.com/SZPDSgy.jpeg&quot;,&quot;https://i.imgur.com/sJv4Xx0.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:17,&quot;title&quot;:&quot;Classic Black T-Shirt&quot;,&quot;slug&quot;:&quot;classic-black-t-shirt&quot;,&quot;price&quot;:35,&quot;description&quot;:&quot;Elevate your everyday style with our Classic Black T-Shirt. This staple piece is crafted from soft, breathable cotton for all-day comfort. Its versatile design features a classic crew neck and short sleeves, making it perfect for layering or wearing on its own. Durable and easy to care for, it's sure to become a favorite in your wardrobe.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/9DqEOV5.jpeg&quot;,&quot;https://i.imgur.com/ae0AEYn.jpeg&quot;,&quot;https://i.imgur.com/mZ4rUjj.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:55,&quot;title&quot;:&quot;Mankike&quot;,&quot;slug&quot;:&quot;mankike&quot;,&quot;price&quot;:10,&quot;description&quot;:&quot;Byron Miguel&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://placehold.co/600x400&quot;],&quot;creationAt&quot;:&quot;2026-06-05T21:22:50.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:22:50.000Z&quot;},{&quot;id&quot;:61,&quot;title&quot;:&quot;Phones&quot;,&quot;slug&quot;:&quot;phones&quot;,&quot;price&quot;:56,&quot;description&quot;:&quot;sell&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://placeimg.com/640/480/any&quot;],&quot;creationAt&quot;:&quot;2026-06-06T02:10:24.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T02:10:24.000Z&quot;},{&quot;id&quot;:65,&quot;title&quot;:&quot;Xiaomi PocoPhone F3&quot;,&quot;slug&quot;:&quot;xiaomi-pocophone-f3&quot;,&quot;price&quot;:400,&quot;description&quot;:&quot;A phone cheaper capable of run demanding tasks quickly and respond faster your instruction. This phone is made for you.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://www.lanacion.com.ar/tecnologia/poco-x3-pro-y-poco-f3-dos-nuevos-smartphones-de-alta-gama-y-bajo-precio-nid22032021/&quot;],&quot;creationAt&quot;:&quot;2026-06-06T03:15:45.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T03:15:45.000Z&quot;},{&quot;id&quot;:66,&quot;title&quot;:&quot;Xiaomi Mi12&quot;,&quot;slug&quot;:&quot;xiaomi-mi12&quot;,&quot;price&quot;:300,&quot;description&quot;:&quot;Xiaomi is better than Samsung at moment to offer price-quialty phone to customers&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://imgs.search.brave.com/X2yDjlGD5QqdhVtAg0Y2Fm5opm8qWCn5WzslXemiejQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/YW5kcm9pZGF1dGhv/cml0eS5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMjIvMDMv/WGlhb21pLTEyLVBy/by1yZWFyLXBhbmVs/LWluLWhhbmQtYW5n/bGVkLmpwZw&quot;],&quot;creationAt&quot;:&quot;2026-06-06T03:21:50.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T03:21:50.000Z&quot;},{&quot;id&quot;:70,&quot;title&quot;:&quot;Karate Test Product&quot;,&quot;slug&quot;:&quot;karate-test-product&quot;,&quot;price&quot;:99,&quot;description&quot;:&quot;Producto creado por prueba automatizada con Karate&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://placeimg.com/640/480/tech&quot;],&quot;creationAt&quot;:&quot;2026-06-06T03:42:46.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T03:42:46.000Z&quot;},{&quot;id&quot;:86,&quot;title&quot;:&quot;Prod QA 1780719177109&quot;,&quot;slug&quot;:&quot;prod-qa-1780719177109&quot;,&quot;price&quot;:99,&quot;description&quot;:&quot;producto de prueba&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://placeimg.com/640/480/tech&quot;],&quot;creationAt&quot;:&quot;2026-06-06T04:12:57.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:12:57.000Z&quot;},{&quot;id&quot;:87,&quot;title&quot;:&quot;Prod Upd 1780719177815&quot;,&quot;slug&quot;:&quot;prod-upd-1780719177815&quot;,&quot;price&quot;:150,&quot;description&quot;:&quot;desc actualizada&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://placeimg.com/640/480/tech&quot;],&quot;creationAt&quot;:&quot;2026-06-06T04:12:58.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:12:59.000Z&quot;},{&quot;id&quot;:89,&quot;title&quot;:&quot;Prod QA 1780719961805&quot;,&quot;slug&quot;:&quot;prod-qa-1780719961805&quot;,&quot;price&quot;:99,&quot;description&quot;:&quot;producto de prueba&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://placeimg.com/640/480/tech&quot;],&quot;creationAt&quot;:&quot;2026-06-06T04:26:02.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:26:02.000Z&quot;},{&quot;id&quot;:90,&quot;title&quot;:&quot;Prod Upd 1780719961940&quot;,&quot;slug&quot;:&quot;prod-upd-1780719961940&quot;,&quot;price&quot;:150,&quot;description&quot;:&quot;desc actualizada&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://placeimg.com/640/480/tech&quot;],&quot;creationAt&quot;:&quot;2026-06-06T04:26:02.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:26:03.000Z&quot;}]
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 200</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response == '#[]'</span>
+
+  <span class="lead-duration duration">0.002</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+    <div class="indention">
+      <b>Feature:</b>
+      <a href="report-feature_3143201188.html">features/categories/categories.feature</a>
+    </div>
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2210035935.html">@post</a>
+       <a href="report-tag_108263003.html">@categories</a>
+</div>
+
+
+  <span class="lead-duration duration">1.894</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-15">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">crear categoria con nombre unico</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-15" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-16">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-16" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def ts = java.lang.System.currentTimeMillis()</span>
+
+  <span class="lead-duration duration">1.033</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def uniqueName = 'Cat QA ' + ts</span>
+
+  <span class="lead-duration duration">0.002</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def payload = { name: '#(uniqueName)', image: 'https://placeimg.com/640/480/cats' }</span>
+
+  <span class="lead-duration duration">0.004</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/categories'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request payload</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method POST</span>
+
+  <span class="lead-duration duration">0.848</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-17">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-17" class="collapse collapsable-details">
+        <pre>23:31:24.371 request:
+1 &gt; POST https://api.escuelajs.co/api/v1/categories
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 80
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;name&quot;:&quot;Cat QA 1780720283257&quot;,&quot;image&quot;:&quot;https:\/\/placeimg.com\/640\/480\/cats&quot;}
+
+23:31:24.998 response time in milliseconds: 625
+1 &lt; 201
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 192
+1 &lt; Content-Security-Policy: script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;img-src 'self' data: https://cdn.jsdelivr.net;default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:31:25 GMT
+1 &lt; Etag: W/&quot;c0-nfe1K2/nbOt5QFPi1M4k1XgZu58&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=iM5IwCrfy9PbT9xlPUPtkONNq6pg9gnomsqXNH2GHEA%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780720284&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=iM5IwCrfy9PbT9xlPUPtkONNq6pg9gnomsqXNH2GHEA%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780720284&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+{&quot;id&quot;:37,&quot;name&quot;:&quot;Cat QA 1780720283257&quot;,&quot;slug&quot;:&quot;cat-qa-1780720283257&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:31:25.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:31:25.000Z&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 201</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response == categorySchema</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response.name == uniqueName</span>
+
+  <span class="lead-duration duration">0.001</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response.id == '#number'</span>
+
+  <span class="lead-duration duration">0.001</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def createdCategoryId = response.id</span>
+
+  <span class="lead-duration duration">0.001</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+    <div class="indention">
+      <b>Feature:</b>
+      <a href="report-feature_3143201188.html">features/categories/categories.feature</a>
+    </div>
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_108263003.html">@categories</a>
+       <a href="report-tag_2149501646.html">@put</a>
+</div>
+
+
+  <span class="lead-duration duration">1.439</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-18">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">actualizar categoria creada dinamicamente</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-18" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-19">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-19" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def ts = java.lang.System.currentTimeMillis()</span>
+
+  <span class="lead-duration duration">0.003</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def uniqueName = 'Cat Put ' + ts</span>
+
+  <span class="lead-duration duration">0.004</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def payload = { name: '#(uniqueName)', image: 'https://placeimg.com/640/480/cats' }</span>
+
+  <span class="lead-duration duration">0.001</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/categories'</span>
+
+  <span class="lead-duration duration">0.003</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request payload</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method POST</span>
+
+  <span class="lead-duration duration">0.853</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-20">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-20" class="collapse collapsable-details">
+        <pre>23:31:24.371 request:
+1 &gt; POST https://api.escuelajs.co/api/v1/categories
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 81
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;name&quot;:&quot;Cat Put 1780720284174&quot;,&quot;image&quot;:&quot;https:\/\/placeimg.com\/640\/480\/cats&quot;}
+
+23:31:25.038 response time in milliseconds: 665
+1 &lt; 201
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 194
+1 &lt; Content-Security-Policy: script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;img-src 'self' data: https://cdn.jsdelivr.net;default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:31:25 GMT
+1 &lt; Etag: W/&quot;c2-xjy2o7bYbgxgaVk2XB9Ne4rFTXY&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=iM5IwCrfy9PbT9xlPUPtkONNq6pg9gnomsqXNH2GHEA%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780720284&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=iM5IwCrfy9PbT9xlPUPtkONNq6pg9gnomsqXNH2GHEA%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780720284&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+{&quot;id&quot;:38,&quot;name&quot;:&quot;Cat Put 1780720284174&quot;,&quot;slug&quot;:&quot;cat-put-1780720284174&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:31:25.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:31:25.000Z&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 201</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def categoryId = response.id</span>
+
+  <span class="lead-duration duration">0.002</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def updatedName = 'Cat Upd ' + ts</span>
+
+  <span class="lead-duration duration">0.002</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/categories/' + categoryId</span>
+
+  <span class="lead-duration duration">0.001</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request { name: '#(updatedName)', image: 'https://placeimg.com/640/480/cats' }</span>
+
+  <span class="lead-duration duration">0.002</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method PUT</span>
+
+  <span class="lead-duration duration">0.559</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-21">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-21" class="collapse collapsable-details">
+        <pre>23:31:25.053 request:
+2 &gt; PUT https://api.escuelajs.co/api/v1/categories/38
+2 &gt; Content-Type: application/json; charset=UTF-8
+2 &gt; Content-Length: 81
+2 &gt; Host: api.escuelajs.co
+2 &gt; Connection: Keep-Alive
+2 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+2 &gt; Accept-Encoding: gzip,deflate
+{&quot;name&quot;:&quot;Cat Upd 1780720284174&quot;,&quot;image&quot;:&quot;https:\/\/placeimg.com\/640\/480\/cats&quot;}
+
+23:31:25.603 response time in milliseconds: 550
+2 &lt; 200
+2 &lt; Access-Control-Allow-Origin: *
+2 &lt; Content-Length: 194
+2 &lt; Content-Security-Policy: script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;img-src 'self' data: https://cdn.jsdelivr.net;default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+2 &lt; Content-Type: application/json; charset=utf-8
+2 &lt; Cross-Origin-Opener-Policy: same-origin
+2 &lt; Cross-Origin-Resource-Policy: same-origin
+2 &lt; Date: Sat, 06 Jun 2026 04:31:25 GMT
+2 &lt; Etag: W/&quot;c2-4Sr+IBLfirxBkPBh/8cTB5GpETo&quot;
+2 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+2 &lt; Origin-Agent-Cluster: ?1
+2 &lt; Referrer-Policy: no-referrer
+2 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=lcLItg3fG3IarbvVZgY2ko4YhEvY5Hrb7w2xLN5dB1w%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780720285&quot;}],&quot;max_age&quot;:3600}
+2 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=lcLItg3fG3IarbvVZgY2ko4YhEvY5Hrb7w2xLN5dB1w%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780720285&quot;
+2 &lt; Server: Heroku
+2 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+2 &lt; Via: 1.1 heroku-router
+2 &lt; X-Content-Type-Options: nosniff
+2 &lt; X-Dns-Prefetch-Control: off
+2 &lt; X-Download-Options: noopen
+2 &lt; X-Frame-Options: SAMEORIGIN
+2 &lt; X-Permitted-Cross-Domain-Policies: none
+2 &lt; X-Xss-Protection: 0
+{&quot;id&quot;:38,&quot;name&quot;:&quot;Cat Upd 1780720284174&quot;,&quot;slug&quot;:&quot;cat-upd-1780720284174&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:31:25.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:31:25.000Z&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 200</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response.id == categoryId</span>
+
+  <span class="lead-duration duration">0.002</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response.name == updatedName</span>
+
+  <span class="lead-duration duration">0.001</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+    <div class="indention">
+      <b>Feature:</b>
+      <a href="report-feature_3143201188.html">features/categories/categories.feature</a>
+    </div>
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_108263003.html">@categories</a>
+       <a href="report-tag_1777685994.html">@delete</a>
+</div>
+
+
+  <span class="lead-duration duration">2.109</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-22">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">borrar categoria nueva</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-22" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-23">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-23" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def ts = java.lang.System.currentTimeMillis()</span>
+
+  <span class="lead-duration duration">0.066</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def uniqueName = 'Cat Del ' + ts</span>
+
+  <span class="lead-duration duration">0.019</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def payload = { name: '#(uniqueName)', image: 'https://placeimg.com/640/480/cats' }</span>
+
+  <span class="lead-duration duration">0.040</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/categories'</span>
+
+  <span class="lead-duration duration">0.010</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request payload</span>
+
+  <span class="lead-duration duration">0.060</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method POST</span>
+
+  <span class="lead-duration duration">1.573</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-24">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-24" class="collapse collapsable-details">
+        <pre>23:31:24.370 request:
+1 &gt; POST https://api.escuelajs.co/api/v1/categories
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 81
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;name&quot;:&quot;Cat Del 1780720283252&quot;,&quot;image&quot;:&quot;https:\/\/placeimg.com\/640\/480\/cats&quot;}
+
+23:31:24.956 response time in milliseconds: 582
+1 &lt; 201
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 194
+1 &lt; Content-Security-Policy: script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;img-src 'self' data: https://cdn.jsdelivr.net;default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:31:25 GMT
+1 &lt; Etag: W/&quot;c2-5A/xUQvHh0YSQ8X1rt5yctV0un4&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=iM5IwCrfy9PbT9xlPUPtkONNq6pg9gnomsqXNH2GHEA%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780720284&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=iM5IwCrfy9PbT9xlPUPtkONNq6pg9gnomsqXNH2GHEA%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780720284&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+{&quot;id&quot;:36,&quot;name&quot;:&quot;Cat Del 1780720283252&quot;,&quot;slug&quot;:&quot;cat-del-1780720283252&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:31:25.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:31:25.000Z&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 201</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* passed">
+  <span class="keyword indention">*</span>
+  <span class="name">def categoryId = response.id</span>
+
+  <span class="lead-duration duration">0.018</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/categories/' + categoryId</span>
+
+  <span class="lead-duration duration">0.001</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method DELETE</span>
+
+  <span class="lead-duration duration">0.317</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-25">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-25" class="collapse collapsable-details">
+        <pre>23:31:24.984 request:
+2 &gt; DELETE https://api.escuelajs.co/api/v1/categories/36
+2 &gt; Host: api.escuelajs.co
+2 &gt; Connection: Keep-Alive
+2 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+2 &gt; Accept-Encoding: gzip,deflate
+
+
+23:31:25.297 response time in milliseconds: 313
+2 &lt; 200
+2 &lt; Access-Control-Allow-Origin: *
+2 &lt; Content-Length: 4
+2 &lt; Content-Security-Policy: script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;img-src 'self' data: https://cdn.jsdelivr.net;default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+2 &lt; Content-Type: text/html; charset=utf-8
+2 &lt; Cross-Origin-Opener-Policy: same-origin
+2 &lt; Cross-Origin-Resource-Policy: same-origin
+2 &lt; Date: Sat, 06 Jun 2026 04:31:25 GMT
+2 &lt; Etag: W/&quot;4-X/5TO4MPCKAyY0ipFgr6/IraRNs&quot;
+2 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+2 &lt; Origin-Agent-Cluster: ?1
+2 &lt; Referrer-Policy: no-referrer
+2 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=lcLItg3fG3IarbvVZgY2ko4YhEvY5Hrb7w2xLN5dB1w%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780720285&quot;}],&quot;max_age&quot;:3600}
+2 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=lcLItg3fG3IarbvVZgY2ko4YhEvY5Hrb7w2xLN5dB1w%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780720285&quot;
+2 &lt; Server: Heroku
+2 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+2 &lt; Via: 1.1 heroku-router
+2 &lt; X-Content-Type-Options: nosniff
+2 &lt; X-Dns-Prefetch-Control: off
+2 &lt; X-Download-Options: noopen
+2 &lt; X-Frame-Options: SAMEORIGIN
+2 &lt; X-Permitted-Cross-Domain-Policies: none
+2 &lt; X-Xss-Protection: 0
+true
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 200</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+    <div class="indention">
+      <b>Feature:</b>
+      <a href="report-feature_3143201188.html">features/categories/categories.feature</a>
+    </div>
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_3355626612.html">@negative</a>
+       <a href="report-tag_108263003.html">@categories</a>
+</div>
+
+
+  <span class="lead-duration duration">0.275</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-26">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">error al pedir categoria que no existe</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-26" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-27">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-27" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/categories/99999999'</span>
+
+  <span class="lead-duration duration">0.003</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method GET</span>
+
+  <span class="lead-duration duration">0.271</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-28">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-28" class="collapse collapsable-details">
+        <pre>23:31:23.574 request:
+1 &gt; GET https://api.escuelajs.co/api/v1/categories/99999999
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+23:31:23.836 response time in milliseconds: 260
+1 &lt; 400
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 202
+1 &lt; Content-Security-Policy: script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;img-src 'self' data: https://cdn.jsdelivr.net;default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:31:23 GMT
+1 &lt; Etag: W/&quot;ca-4ERqY8zJB6NSlhB/eqN8AikLsiU&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=sMSFU6PI6eXN7KJydGVPq2obssDl6S8r6r3vkM4Y1i0%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780720283&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=sMSFU6PI6eXN7KJydGVPq2obssDl6S8r6r3vkM4Y1i0%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780720283&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+{&quot;path&quot;:&quot;/api/v1/categories/99999999&quot;,&quot;timestamp&quot;:&quot;2026-06-06T04:31:23.994Z&quot;,&quot;name&quot;:&quot;EntityNotFoundError&quot;,&quot;message&quot;:&quot;Could not find any entity of type \&quot;Category\&quot; matching: {\n    \&quot;id\&quot;: 99999999\n}&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 400</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+    <div class="indention">
+      <b>Feature:</b>
+      <a href="report-feature_3143201188.html">features/categories/categories.feature</a>
+    </div>
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_3355626612.html">@negative</a>
+       <a href="report-tag_108263003.html">@categories</a>
+</div>
+
+
+  <span class="lead-duration duration">0.812</span>
+
+
+  <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-29">
+
+<div class="brief passed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">error 500 si mando post sin body a categorias</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-29" class="collapse collapsable-details ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#steps-30">
+
+<div class="brief passed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-30" class="inner-level collapse collapsable-details ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/categories'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request {}</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method POST</span>
+
+  <span class="lead-duration duration">0.811</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-31">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-31" class="collapse collapsable-details">
+        <pre>23:31:24.370 request:
+1 &gt; POST https://api.escuelajs.co/api/v1/categories
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 2
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{}
+
+23:31:24.676 response time in milliseconds: 304
+1 &lt; 500
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 52
+1 &lt; Content-Security-Policy: script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;img-src 'self' data: https://cdn.jsdelivr.net;default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:31:24 GMT
+1 &lt; Etag: W/&quot;34-rlKccw1E+/fV8niQk4oFitDfPro&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=iM5IwCrfy9PbT9xlPUPtkONNq6pg9gnomsqXNH2GHEA%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780720284&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=iM5IwCrfy9PbT9xlPUPtkONNq6pg9gnomsqXNH2GHEA%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780720284&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+{&quot;statusCode&quot;:500,&quot;message&quot;:&quot;Internal server error&quot;}
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then passed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 500</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-1 col-md-offset-10">
+      <i class="fa fa-chevron-circle-down fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('show')"></i>
+      <i class="fa fa-chevron-circle-up fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('hide')"></i>
+    </div>
+  </div>
+</div>
+
+<br/>
+
+<nav class="navbar navbar-default" id="footer">
+  <div class="container-fluid">
+    <p class="navbar-text navbar-right">
+        <small>generate Cucumber HTML reports via:&nbsp;</small>
+        <a class="navbar-link" href="https://github.com/jenkinsci/cucumber-reports-plugin">Jenkins Plugin</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-reporting">Standalone</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-sandwich">Sandwich</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/maven-cucumber-reporting">Maven</a>
+        &nbsp;&nbsp;
+    </p>
+  </div>
+</nav>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "valid": {
+    "name": "Karate Test User",
+    "email": "karateuser_AUTO@testmail.com",
+    "password": "KaratePass123!",
+    "avatar": "https://placeimg.com/640/480/people"
+  },
+  "updated": {
+    "name": "Karate User Updated",
+    "email": "karateupdated_AUTO@testmail.com"
+  },
+  "invalid_bad_email": {
+    "name": "Usuario Invalido",
+    "email": "not-an-email",
+    "password": "Password123",
+    "avatar": "https://placeimg.com/640/480/any"
+  },
+  "invalid_missing_password": {
+    "name": "Sin Password",
+    "email": "sinpassword@testmail.com",
+    "avatar": "https://placeimg.com/640/480/any"
+  }
+}

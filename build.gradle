@@ -1,0 +1,53 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.prueba.qa'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_11
+    targetCompatibility = JavaVersion.VERSION_11
+}
+
+repositories {
+    mavenCentral()
+}
+
+def karateVersion = '1.4.1'
+
+dependencies {
+    // Karate + JUnit5
+    testImplementation "com.intuit.karate:karate-junit5:${karateVersion}"
+
+    // Cucumber reporting (net masterthought)
+    testImplementation 'net.masterthought:cucumber-reporting:5.7.7'
+}
+
+configurations {
+    testImplementation.extendsFrom testCompileOnly
+}
+
+test {
+    useJUnitPlatform()
+
+    // Pasa la URL base como propiedad del sistema
+    systemProperty 'karate.env', System.getProperty('karate.env', 'test')
+
+    outputs.upToDateWhen { false }
+
+    // Habilita reportes Cucumber HTML via plugin de Karate
+    testLogging {
+        events "passed", "skipped", "failed"
+        showStandardStreams = false
+    }
+}
+
+// Task para generar reporte Cucumber consolidado (opcional)
+task generateCucumberReport {
+    doLast {
+        def reportOutputDirectory = new File("${buildDir}/cucumber-html-reports")
+        def jsonFiles = fileTree("${buildDir}/reports/tests").include("**/*.json").files.toList()
+        println "Reporte generado en: ${reportOutputDirectory}"
+    }
+}

@@ -1,0 +1,3604 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+    <link rel="stylesheet" href="res/bootstrap.min.css" type="text/css"/>
+    <link rel="stylesheet" href="res/karate-report.css" type="text/css"/>
+    <link rel="shortcut icon" href="favicon.ico"/>
+    <script type="text/javascript" src="res/jquery.min.js"></script>
+    <script type="text/javascript" src="res/jquery.tablesorter.min.js"></script>
+    <script type="text/javascript" src="res/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="res/bootstrap.min.js"></script>
+    <script type="text/javascript" src="res/karate-report.js"></script>
+    <script type="text/javascript" src="res/Resemble.js"></script>
+    <script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
+  api_host:'https://app.posthog.com',
+  persistence:'localStorage',
+  autocapture:false,
+  capture_pageview:false,
+  api_transport:'sendBeacon',
+  loaded: function(posthog) { 
+    posthog.capture("report_feature",{distinct_id:"c84a5b40-a263-4ca7-97e0-14741145fc5d",karate_version:"1.4.1",karate_meta:null});
+  }
+});
+</script>
+
+    <title>features.categories.categories</title>
+  </head>
+  <body>
+    <div id="root-container">
+      <div id="leftnav">
+        
+        <div>
+  <div class="nav-logo">
+    <a href="https://karatelabs.io">
+      <img src="karate-labs-logo-ring.svg" alt="Karate Labs"/>
+    </a>
+    <div class="nav-count">
+      <div id="nav-pass" class="bg-success">9</div>
+      <div id="nav-fail" class="bg-danger">0</div>
+    </div>
+  </div>
+  <div id="nav-env">
+    <div>test</div>
+  </div>
+  <div id="nav-type">
+    <div>Scenarios</div>
+  </div>
+  <div id="nav-date">
+    <div>2026-06-05 11:26:01 p. m.</div>
+  </div>
+</div>
+
+        <div class="nav-container">
+          <div class="nav-item passed">
+            <a href="#[1:10]"><span>[1:10]</span> <span>listar todas las categorias y ver que sea un array</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[2:21]"><span>[2:21]</span> <span>buscar categoria por id y validar su schema</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[3:35]"><span>[3:35]</span> <span>validar que el content type sea application json</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[4:42]"><span>[4:42]</span> <span>ver productos de una categoria puntual</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[5:54]"><span>[5:54]</span> <span>crear categoria con nombre unico</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[6:68]"><span>[6:68]</span> <span>actualizar categoria creada dinamicamente</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[7:87]"><span>[7:87]</span> <span>borrar categoria nueva</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[8:102]"><span>[8:102]</span> <span>error al pedir categoria que no existe</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[9:108]"><span>[9:108]</span> <span>error 500 si mando post sin body a categorias</span></a>
+          </div>
+        </div>
+      </div>
+      <div id="content">
+        <div class="page-heading alert alert-primary">
+          <a href="karate-summary.html">Summary</a><span class="feature-label">|</span>
+          <a href="karate-tags.html">Tags</a><span class="feature-label">|</span>
+          <span class="feature-label">Feature:</span>
+          <span class="feature-path">features/categories/categories.feature</span><span class="feature-label">|</span>
+          <span class="feature-name">pruebas de categorias</span>
+          <span class="feature-description"></span>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[1:10]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">get</a><a class="badge badge-primary" href="karate-tags.html">smoke</a><a class="badge badge-primary" href="karate-tags.html">categories</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[1:10]</span>
+                <span class="scenario-name">listar todas las categorias y ver que sea un array</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>1751</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[1:10]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">6</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5">23:25:56.886 karate.env = test 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categorySchema = read(&#39;classpath:schemas/category-schema.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">168</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categoryData = read(&#39;classpath:data/category.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">6</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.11">
+      <div class="step-ref passed">11</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/categories&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.12">
+      <div class="step-ref passed">12</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1487</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.12">23:25:57.757 request:
+1 &gt; GET https://api.escuelajs.co/api/v1/categories
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+23:25:58.731 response time in milliseconds: 962
+1 &lt; 200
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 2333
+1 &lt; Content-Security-Policy: script-src &#39;self&#39; &#39;unsafe-inline&#39; https://cdn.jsdelivr.net;img-src &#39;self&#39; data: https://cdn.jsdelivr.net;default-src &#39;self&#39;;base-uri &#39;self&#39;;font-src &#39;self&#39; https: data:;form-action &#39;self&#39;;frame-ancestors &#39;self&#39;;object-src &#39;none&#39;;script-src-attr &#39;none&#39;;style-src &#39;self&#39; https: &#39;unsafe-inline&#39;;upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:25:58 GMT
+1 &lt; Etag: W/&quot;91d-CJp2ddVOkEhAFfgM2xspJyfQ1mI&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=qpz7MUqBcKzQvG2Kp%2BfaBGFtHnM6DBivFMMFunotSQI%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780719958&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=qpz7MUqBcKzQvG2Kp%2BfaBGFtHnM6DBivFMMFunotSQI%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780719958&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+[{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Notebooks y Computadoras&quot;,&quot;slug&quot;:&quot;notebooks-y-computadoras&quot;,&quot;image&quot;:&quot;https://noticias.bidcom.com.ar/wp-content/uploads/2022/08/notebook-dell.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:59.000Z&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Audio y Sonido&quot;,&quot;slug&quot;:&quot;audio-y-sonido&quot;,&quot;image&quot;:&quot;https://promart.vteximg.com.br/arquivos/audifonos-bose-1.jpg?v=638097811865670000&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:36.000Z&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;Consolas y Videojuegos&quot;,&quot;slug&quot;:&quot;consolas-y-videojuegos&quot;,&quot;image&quot;:&quot;https://i.blogs.es/f16b7c/xbox-ps5-nintendo-switch/1366_2000.jpeg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:53.000Z&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;Monitores&quot;,&quot;slug&quot;:&quot;monitores&quot;,&quot;image&quot;:&quot;https://img.global.news.samsung.com/co/wp-content/uploads/2021/07/Photo-Samsung-Launches-New-High-Resolution-2021-Monitor-Lineup-3-704x334.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:29:44.000Z&quot;},{&quot;id&quot;:6,&quot;name&quot;:&quot;cuero&quot;,&quot;slug&quot;:&quot;cuero&quot;,&quot;image&quot;:&quot;https://lederhd.com/productos/cuero-vacuno-para-tapiceria-y-marroquineria/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;},{&quot;id&quot;:7,&quot;name&quot;:&quot;string&quot;,&quot;slug&quot;:&quot;string&quot;,&quot;image&quot;:&quot;https://pravatar.cc/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;Cámaras de seguridad &quot;,&quot;slug&quot;:&quot;camaras-de-seguridad&quot;,&quot;image&quot;:&quot;https://sjss.com.mx/wp-content/uploads/2024/11/como-eleguir-camaras-de-seguridad.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;},{&quot;id&quot;:13,&quot;name&quot;:&quot;Fundas&quot;,&quot;slug&quot;:&quot;fundas&quot;,&quot;image&quot;:&quot;https://acdn-us.mitiendanube.com/stores/078/254/products/4d1491fe-6206-4181-92a0-8960e1bb6a901-2ea819427e3a3e7c4016568776399825-1024-1024.webp&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;},{&quot;id&quot;:32,&quot;name&quot;:&quot;Teclados&quot;,&quot;slug&quot;:&quot;teclados&quot;,&quot;image&quot;:&quot;https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAUV9p7uXOkrGnbmFd1B4zdYKoDdfwHvk5qA&amp;s&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;}]
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.13">
+      <div class="step-ref passed">13</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.14">
+      <div class="step-ref passed">14</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response == &#39;#[]&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">43</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.15">
+      <div class="step-ref passed">15</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>assert response.length &gt; 0</span>
+      </div>
+    </div>
+    <div class="time-cell passed">34</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.16">
+      <div class="step-ref passed">16</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response[0].id == &#39;#number&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.17">
+      <div class="step-ref passed">17</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response[0].name == &#39;#string&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.18">
+      <div class="step-ref passed">18</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response[0].image == &#39;#string&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[2:21]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">get</a><a class="badge badge-primary" href="karate-tags.html">categories</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[2:21]</span>
+                <span class="scenario-name">buscar categoria por id y validar su schema</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>2220</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[2:21]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[2:21]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5">23:25:56.884 karate.env = test 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:21]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categorySchema = read(&#39;classpath:schemas/category-schema.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">172</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:21]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categoryData = read(&#39;classpath:data/category.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">6</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.22">
+      <div class="step-ref passed">22</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/categories&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.23">
+      <div class="step-ref passed">23</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1488</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.23">23:25:57.750 request:
+1 &gt; GET https://api.escuelajs.co/api/v1/categories
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+23:25:58.733 response time in milliseconds: 973
+1 &lt; 200
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 2333
+1 &lt; Content-Security-Policy: script-src &#39;self&#39; &#39;unsafe-inline&#39; https://cdn.jsdelivr.net;img-src &#39;self&#39; data: https://cdn.jsdelivr.net;default-src &#39;self&#39;;base-uri &#39;self&#39;;font-src &#39;self&#39; https: data:;form-action &#39;self&#39;;frame-ancestors &#39;self&#39;;object-src &#39;none&#39;;script-src-attr &#39;none&#39;;style-src &#39;self&#39; https: &#39;unsafe-inline&#39;;upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:25:58 GMT
+1 &lt; Etag: W/&quot;91d-CJp2ddVOkEhAFfgM2xspJyfQ1mI&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=qpz7MUqBcKzQvG2Kp%2BfaBGFtHnM6DBivFMMFunotSQI%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780719958&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=qpz7MUqBcKzQvG2Kp%2BfaBGFtHnM6DBivFMMFunotSQI%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780719958&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+[{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Notebooks y Computadoras&quot;,&quot;slug&quot;:&quot;notebooks-y-computadoras&quot;,&quot;image&quot;:&quot;https://noticias.bidcom.com.ar/wp-content/uploads/2022/08/notebook-dell.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:59.000Z&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Audio y Sonido&quot;,&quot;slug&quot;:&quot;audio-y-sonido&quot;,&quot;image&quot;:&quot;https://promart.vteximg.com.br/arquivos/audifonos-bose-1.jpg?v=638097811865670000&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:36.000Z&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;Consolas y Videojuegos&quot;,&quot;slug&quot;:&quot;consolas-y-videojuegos&quot;,&quot;image&quot;:&quot;https://i.blogs.es/f16b7c/xbox-ps5-nintendo-switch/1366_2000.jpeg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:53.000Z&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;Monitores&quot;,&quot;slug&quot;:&quot;monitores&quot;,&quot;image&quot;:&quot;https://img.global.news.samsung.com/co/wp-content/uploads/2021/07/Photo-Samsung-Launches-New-High-Resolution-2021-Monitor-Lineup-3-704x334.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:29:44.000Z&quot;},{&quot;id&quot;:6,&quot;name&quot;:&quot;cuero&quot;,&quot;slug&quot;:&quot;cuero&quot;,&quot;image&quot;:&quot;https://lederhd.com/productos/cuero-vacuno-para-tapiceria-y-marroquineria/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;},{&quot;id&quot;:7,&quot;name&quot;:&quot;string&quot;,&quot;slug&quot;:&quot;string&quot;,&quot;image&quot;:&quot;https://pravatar.cc/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;Cámaras de seguridad &quot;,&quot;slug&quot;:&quot;camaras-de-seguridad&quot;,&quot;image&quot;:&quot;https://sjss.com.mx/wp-content/uploads/2024/11/como-eleguir-camaras-de-seguridad.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;},{&quot;id&quot;:13,&quot;name&quot;:&quot;Fundas&quot;,&quot;slug&quot;:&quot;fundas&quot;,&quot;image&quot;:&quot;https://acdn-us.mitiendanube.com/stores/078/254/products/4d1491fe-6206-4181-92a0-8960e1bb6a901-2ea819427e3a3e7c4016568776399825-1024-1024.webp&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;},{&quot;id&quot;:32,&quot;name&quot;:&quot;Teclados&quot;,&quot;slug&quot;:&quot;teclados&quot;,&quot;image&quot;:&quot;https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAUV9p7uXOkrGnbmFd1B4zdYKoDdfwHvk5qA&amp;s&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;}]
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.24">
+      <div class="step-ref passed">24</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.25">
+      <div class="step-ref passed">25</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def catId = response[0].id</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.27">
+      <div class="step-ref passed">27</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/categories/&#39; + catId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">48</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.28">
+      <div class="step-ref passed">28</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">494</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.28">23:25:58.805 request:
+2 &gt; GET https://api.escuelajs.co/api/v1/categories/1
+2 &gt; Host: api.escuelajs.co
+2 &gt; Connection: Keep-Alive
+2 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+2 &gt; Accept-Encoding: gzip,deflate
+
+
+23:25:59.290 response time in milliseconds: 481
+2 &lt; 200
+2 &lt; Access-Control-Allow-Origin: *
+2 &lt; Content-Length: 253
+2 &lt; Content-Security-Policy: script-src &#39;self&#39; &#39;unsafe-inline&#39; https://cdn.jsdelivr.net;img-src &#39;self&#39; data: https://cdn.jsdelivr.net;default-src &#39;self&#39;;base-uri &#39;self&#39;;font-src &#39;self&#39; https: data:;form-action &#39;self&#39;;frame-ancestors &#39;self&#39;;object-src &#39;none&#39;;script-src-attr &#39;none&#39;;style-src &#39;self&#39; https: &#39;unsafe-inline&#39;;upgrade-insecure-requests
+2 &lt; Content-Type: application/json; charset=utf-8
+2 &lt; Cross-Origin-Opener-Policy: same-origin
+2 &lt; Cross-Origin-Resource-Policy: same-origin
+2 &lt; Date: Sat, 06 Jun 2026 04:25:59 GMT
+2 &lt; Etag: W/&quot;fd-IOwoxXywEik4sglYiZcAv9lTMk4&quot;
+2 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+2 &lt; Origin-Agent-Cluster: ?1
+2 &lt; Referrer-Policy: no-referrer
+2 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=Omx9%2BSJ7xAW73A%2FVO9Bl%2BbwS6EiiXsSIj7RxhyiYkWE%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780719959&quot;}],&quot;max_age&quot;:3600}
+2 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=Omx9%2BSJ7xAW73A%2FVO9Bl%2BbwS6EiiXsSIj7RxhyiYkWE%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780719959&quot;
+2 &lt; Server: Heroku
+2 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+2 &lt; Via: 1.1 heroku-router
+2 &lt; X-Content-Type-Options: nosniff
+2 &lt; X-Dns-Prefetch-Control: off
+2 &lt; X-Download-Options: noopen
+2 &lt; X-Frame-Options: SAMEORIGIN
+2 &lt; X-Permitted-Cross-Domain-Policies: none
+2 &lt; X-Xss-Protection: 0
+{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.29">
+      <div class="step-ref passed">29</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.30">
+      <div class="step-ref passed">30</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response == categorySchema</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.31">
+      <div class="step-ref passed">31</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response.id == catId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.32">
+      <div class="step-ref passed">32</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response.name == &#39;#string&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[3:35]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">get</a><a class="badge badge-primary" href="karate-tags.html">categories</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[3:35]</span>
+                <span class="scenario-name">validar que el content type sea application json</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>1724</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[3:35]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[3:35]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5">23:25:56.883 karate.env = test 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:35]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categorySchema = read(&#39;classpath:schemas/category-schema.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">186</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:35]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categoryData = read(&#39;classpath:data/category.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">9</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.36">
+      <div class="step-ref passed">36</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/categories&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.37">
+      <div class="step-ref passed">37</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1483</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.37">23:25:57.755 request:
+1 &gt; GET https://api.escuelajs.co/api/v1/categories
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+23:25:58.733 response time in milliseconds: 964
+1 &lt; 200
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 2333
+1 &lt; Content-Security-Policy: script-src &#39;self&#39; &#39;unsafe-inline&#39; https://cdn.jsdelivr.net;img-src &#39;self&#39; data: https://cdn.jsdelivr.net;default-src &#39;self&#39;;base-uri &#39;self&#39;;font-src &#39;self&#39; https: data:;form-action &#39;self&#39;;frame-ancestors &#39;self&#39;;object-src &#39;none&#39;;script-src-attr &#39;none&#39;;style-src &#39;self&#39; https: &#39;unsafe-inline&#39;;upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:25:58 GMT
+1 &lt; Etag: W/&quot;91d-CJp2ddVOkEhAFfgM2xspJyfQ1mI&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=qpz7MUqBcKzQvG2Kp%2BfaBGFtHnM6DBivFMMFunotSQI%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780719958&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=qpz7MUqBcKzQvG2Kp%2BfaBGFtHnM6DBivFMMFunotSQI%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780719958&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+[{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Notebooks y Computadoras&quot;,&quot;slug&quot;:&quot;notebooks-y-computadoras&quot;,&quot;image&quot;:&quot;https://noticias.bidcom.com.ar/wp-content/uploads/2022/08/notebook-dell.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:59.000Z&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Audio y Sonido&quot;,&quot;slug&quot;:&quot;audio-y-sonido&quot;,&quot;image&quot;:&quot;https://promart.vteximg.com.br/arquivos/audifonos-bose-1.jpg?v=638097811865670000&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:36.000Z&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;Consolas y Videojuegos&quot;,&quot;slug&quot;:&quot;consolas-y-videojuegos&quot;,&quot;image&quot;:&quot;https://i.blogs.es/f16b7c/xbox-ps5-nintendo-switch/1366_2000.jpeg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:53.000Z&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;Monitores&quot;,&quot;slug&quot;:&quot;monitores&quot;,&quot;image&quot;:&quot;https://img.global.news.samsung.com/co/wp-content/uploads/2021/07/Photo-Samsung-Launches-New-High-Resolution-2021-Monitor-Lineup-3-704x334.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:29:44.000Z&quot;},{&quot;id&quot;:6,&quot;name&quot;:&quot;cuero&quot;,&quot;slug&quot;:&quot;cuero&quot;,&quot;image&quot;:&quot;https://lederhd.com/productos/cuero-vacuno-para-tapiceria-y-marroquineria/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;},{&quot;id&quot;:7,&quot;name&quot;:&quot;string&quot;,&quot;slug&quot;:&quot;string&quot;,&quot;image&quot;:&quot;https://pravatar.cc/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;Cámaras de seguridad &quot;,&quot;slug&quot;:&quot;camaras-de-seguridad&quot;,&quot;image&quot;:&quot;https://sjss.com.mx/wp-content/uploads/2024/11/como-eleguir-camaras-de-seguridad.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;},{&quot;id&quot;:13,&quot;name&quot;:&quot;Fundas&quot;,&quot;slug&quot;:&quot;fundas&quot;,&quot;image&quot;:&quot;https://acdn-us.mitiendanube.com/stores/078/254/products/4d1491fe-6206-4181-92a0-8960e1bb6a901-2ea819427e3a3e7c4016568776399825-1024-1024.webp&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;},{&quot;id&quot;:32,&quot;name&quot;:&quot;Teclados&quot;,&quot;slug&quot;:&quot;teclados&quot;,&quot;image&quot;:&quot;https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAUV9p7uXOkrGnbmFd1B4zdYKoDdfwHvk5qA&amp;s&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;}]
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.38">
+      <div class="step-ref passed">38</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.39">
+      <div class="step-ref passed">39</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match responseHeaders[&#39;Content-Type&#39;][0] contains &#39;application/json&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">43</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[4:42]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">get</a><a class="badge badge-primary" href="karate-tags.html">categories</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[4:42]</span>
+                <span class="scenario-name">ver productos de una categoria puntual</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>2220</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[4:42]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[4:42]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">5</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5">23:25:56.883 karate.env = test 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:42]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categorySchema = read(&#39;classpath:schemas/category-schema.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">170</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:42]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categoryData = read(&#39;classpath:data/category.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">59</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.43">
+      <div class="step-ref passed">43</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/categories&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.44">
+      <div class="step-ref passed">44</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1408</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.44">23:25:57.751 request:
+1 &gt; GET https://api.escuelajs.co/api/v1/categories
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+23:25:58.731 response time in milliseconds: 969
+1 &lt; 200
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 2333
+1 &lt; Content-Security-Policy: script-src &#39;self&#39; &#39;unsafe-inline&#39; https://cdn.jsdelivr.net;img-src &#39;self&#39; data: https://cdn.jsdelivr.net;default-src &#39;self&#39;;base-uri &#39;self&#39;;font-src &#39;self&#39; https: data:;form-action &#39;self&#39;;frame-ancestors &#39;self&#39;;object-src &#39;none&#39;;script-src-attr &#39;none&#39;;style-src &#39;self&#39; https: &#39;unsafe-inline&#39;;upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:25:58 GMT
+1 &lt; Etag: W/&quot;91d-CJp2ddVOkEhAFfgM2xspJyfQ1mI&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=qpz7MUqBcKzQvG2Kp%2BfaBGFtHnM6DBivFMMFunotSQI%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780719958&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=qpz7MUqBcKzQvG2Kp%2BfaBGFtHnM6DBivFMMFunotSQI%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780719958&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+[{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Notebooks y Computadoras&quot;,&quot;slug&quot;:&quot;notebooks-y-computadoras&quot;,&quot;image&quot;:&quot;https://noticias.bidcom.com.ar/wp-content/uploads/2022/08/notebook-dell.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:59.000Z&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Audio y Sonido&quot;,&quot;slug&quot;:&quot;audio-y-sonido&quot;,&quot;image&quot;:&quot;https://promart.vteximg.com.br/arquivos/audifonos-bose-1.jpg?v=638097811865670000&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:36.000Z&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;Consolas y Videojuegos&quot;,&quot;slug&quot;:&quot;consolas-y-videojuegos&quot;,&quot;image&quot;:&quot;https://i.blogs.es/f16b7c/xbox-ps5-nintendo-switch/1366_2000.jpeg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:54:53.000Z&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;Monitores&quot;,&quot;slug&quot;:&quot;monitores&quot;,&quot;image&quot;:&quot;https://img.global.news.samsung.com/co/wp-content/uploads/2021/07/Photo-Samsung-Launches-New-High-Resolution-2021-Monitor-Lineup-3-704x334.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:29:44.000Z&quot;},{&quot;id&quot;:6,&quot;name&quot;:&quot;cuero&quot;,&quot;slug&quot;:&quot;cuero&quot;,&quot;image&quot;:&quot;https://lederhd.com/productos/cuero-vacuno-para-tapiceria-y-marroquineria/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:49:03.000Z&quot;},{&quot;id&quot;:7,&quot;name&quot;:&quot;string&quot;,&quot;slug&quot;:&quot;string&quot;,&quot;image&quot;:&quot;https://pravatar.cc/&quot;,&quot;creationAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:01:37.000Z&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;Cámaras de seguridad &quot;,&quot;slug&quot;:&quot;camaras-de-seguridad&quot;,&quot;image&quot;:&quot;https://sjss.com.mx/wp-content/uploads/2024/11/como-eleguir-camaras-de-seguridad.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:11:33.000Z&quot;},{&quot;id&quot;:13,&quot;name&quot;:&quot;Fundas&quot;,&quot;slug&quot;:&quot;fundas&quot;,&quot;image&quot;:&quot;https://acdn-us.mitiendanube.com/stores/078/254/products/4d1491fe-6206-4181-92a0-8960e1bb6a901-2ea819427e3a3e7c4016568776399825-1024-1024.webp&quot;,&quot;creationAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T22:49:07.000Z&quot;},{&quot;id&quot;:32,&quot;name&quot;:&quot;Teclados&quot;,&quot;slug&quot;:&quot;teclados&quot;,&quot;image&quot;:&quot;https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAUV9p7uXOkrGnbmFd1B4zdYKoDdfwHvk5qA&amp;s&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:20:45.000Z&quot;}]
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.45">
+      <div class="step-ref passed">45</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.46">
+      <div class="step-ref passed">46</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def catId = response[0].id</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.48">
+      <div class="step-ref passed">48</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/categories/&#39; + catId + &#39;/products&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">33</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.49">
+      <div class="step-ref passed">49</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">540</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.49">23:25:58.784 request:
+2 &gt; GET https://api.escuelajs.co/api/v1/categories/1/products
+2 &gt; Host: api.escuelajs.co
+2 &gt; Connection: Keep-Alive
+2 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+2 &gt; Accept-Encoding: gzip,deflate
+
+
+23:25:59.312 response time in milliseconds: 506
+2 &lt; 200
+2 &lt; Access-Control-Allow-Origin: *
+2 &lt; Content-Length: 18411
+2 &lt; Content-Security-Policy: script-src &#39;self&#39; &#39;unsafe-inline&#39; https://cdn.jsdelivr.net;img-src &#39;self&#39; data: https://cdn.jsdelivr.net;default-src &#39;self&#39;;base-uri &#39;self&#39;;font-src &#39;self&#39; https: data:;form-action &#39;self&#39;;frame-ancestors &#39;self&#39;;object-src &#39;none&#39;;script-src-attr &#39;none&#39;;style-src &#39;self&#39; https: &#39;unsafe-inline&#39;;upgrade-insecure-requests
+2 &lt; Content-Type: application/json; charset=utf-8
+2 &lt; Cross-Origin-Opener-Policy: same-origin
+2 &lt; Cross-Origin-Resource-Policy: same-origin
+2 &lt; Date: Sat, 06 Jun 2026 04:25:59 GMT
+2 &lt; Etag: W/&quot;47eb-Jrmu6IOd91J/wHUEMDCRVvunNxo&quot;
+2 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+2 &lt; Origin-Agent-Cluster: ?1
+2 &lt; Referrer-Policy: no-referrer
+2 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=Omx9%2BSJ7xAW73A%2FVO9Bl%2BbwS6EiiXsSIj7RxhyiYkWE%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780719959&quot;}],&quot;max_age&quot;:3600}
+2 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=Omx9%2BSJ7xAW73A%2FVO9Bl%2BbwS6EiiXsSIj7RxhyiYkWE%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780719959&quot;
+2 &lt; Server: Heroku
+2 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+2 &lt; Via: 1.1 heroku-router
+2 &lt; X-Content-Type-Options: nosniff
+2 &lt; X-Dns-Prefetch-Control: off
+2 &lt; X-Download-Options: noopen
+2 &lt; X-Frame-Options: SAMEORIGIN
+2 &lt; X-Permitted-Cross-Domain-Policies: none
+2 &lt; X-Xss-Protection: 0
+[{&quot;id&quot;:2,&quot;title&quot;:&quot;Classic Red Pullover Hoodie&quot;,&quot;slug&quot;:&quot;classic-red-pullover-hoodie&quot;,&quot;price&quot;:10,&quot;description&quot;:&quot;Elevate your casual wardrobe with our Classic Red Pullover Hoodie. Crafted with a soft cotton blend for ultimate comfort, this vibrant red hoodie features a kangaroo pocket, adjustable drawstring hood, and ribbed cuffs for a snug fit. The timeless design ensures easy pairing with jeans or joggers for a relaxed yet stylish look, making it a versatile addition to your everyday attire.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/1twoaDy.jpeg&quot;,&quot;https://i.imgur.com/FDwQgLy.jpeg&quot;,&quot;https://i.imgur.com/kg1ZhhH.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:3,&quot;title&quot;:&quot;Classic Heather Gray Hoodie&quot;,&quot;slug&quot;:&quot;classic-heather-gray-hoodie&quot;,&quot;price&quot;:69,&quot;description&quot;:&quot;Stay cozy and stylish with our Classic Heather Gray Hoodie. Crafted from soft, durable fabric, it features a kangaroo pocket, adjustable drawstring hood, and ribbed cuffs. Perfect for a casual day out or a relaxing evening in, this hoodie is a versatile addition to any wardrobe.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/cHddUCu.jpeg&quot;,&quot;https://i.imgur.com/CFOjAgK.jpeg&quot;,&quot;https://i.imgur.com/wbIMMme.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:4,&quot;title&quot;:&quot;Classic Grey Hooded Sweatshirt&quot;,&quot;slug&quot;:&quot;classic-grey-hooded-sweatshirt&quot;,&quot;price&quot;:90,&quot;description&quot;:&quot;Elevate your casual wear with our Classic Grey Hooded Sweatshirt. Made from a soft cotton blend, this hoodie features a front kangaroo pocket, an adjustable drawstring hood, and ribbed cuffs for a snug fit. Perfect for those chilly evenings or lazy weekends, it pairs effortlessly with your favorite jeans or joggers.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/R2PN9Wq.jpeg&quot;,&quot;https://i.imgur.com/IvxMPFr.jpeg&quot;,&quot;https://i.imgur.com/7eW9nXP.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:5,&quot;title&quot;:&quot;Classic Black Hooded Sweatshirt&quot;,&quot;slug&quot;:&quot;classic-black-hooded-sweatshirt&quot;,&quot;price&quot;:79,&quot;description&quot;:&quot;Elevate your casual wardrobe with our Classic Black Hooded Sweatshirt. Made from high-quality, soft fabric that ensures comfort and durability, this hoodie features a spacious kangaroo pocket and an adjustable drawstring hood. Its versatile design makes it perfect for a relaxed day at home or a casual outing.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/cSytoSD.jpeg&quot;,&quot;https://i.imgur.com/WwKucXb.jpeg&quot;,&quot;https://i.imgur.com/cE2Dxh9.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:6,&quot;title&quot;:&quot;Classic Comfort Fit Joggers&quot;,&quot;slug&quot;:&quot;classic-comfort-fit-joggers&quot;,&quot;price&quot;:25,&quot;description&quot;:&quot;Discover the perfect blend of style and comfort with our Classic Comfort Fit Joggers. These versatile black joggers feature a soft elastic waistband with an adjustable drawstring, two side pockets, and ribbed ankle cuffs for a secure fit. Made from a lightweight and durable fabric, they are ideal for both active days and relaxed lounging.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/ZKGofuB.jpeg&quot;,&quot;https://i.imgur.com/GJi73H0.jpeg&quot;,&quot;https://i.imgur.com/633Fqrz.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:7,&quot;title&quot;:&quot;Classic Comfort Drawstring Joggers&quot;,&quot;slug&quot;:&quot;classic-comfort-drawstring-joggers&quot;,&quot;price&quot;:79,&quot;description&quot;:&quot;Experience the perfect blend of comfort and style with our Classic Comfort Drawstring Joggers. Designed for a relaxed fit, these joggers feature a soft, stretchable fabric, convenient side pockets, and an adjustable drawstring waist with elegant gold-tipped detailing. Ideal for lounging or running errands, these pants will quickly become your go-to for effortless, casual wear.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/mp3rUty.jpeg&quot;,&quot;https://i.imgur.com/JQRGIc2.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:8,&quot;title&quot;:&quot;Classic Red Jogger Sweatpants&quot;,&quot;slug&quot;:&quot;classic-red-jogger-sweatpants&quot;,&quot;price&quot;:98,&quot;description&quot;:&quot;Experience ultimate comfort with our red jogger sweatpants, perfect for both workout sessions and lounging around the house. Made with soft, durable fabric, these joggers feature a snug waistband, adjustable drawstring, and practical side pockets for functionality. Their tapered design and elastic cuffs offer a modern fit that keeps you looking stylish on the go.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/9LFjwpI.jpeg&quot;,&quot;https://i.imgur.com/vzrTgUR.jpeg&quot;,&quot;https://i.imgur.com/p5NdI6n.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:9,&quot;title&quot;:&quot;Classic Navy Blue Baseball Cap&quot;,&quot;slug&quot;:&quot;classic-navy-blue-baseball-cap&quot;,&quot;price&quot;:61,&quot;description&quot;:&quot;Step out in style with this sleek navy blue baseball cap. Crafted from durable material, it features a smooth, structured design and an adjustable strap for the perfect fit. Protect your eyes from the sun and complement your casual looks with this versatile and timeless accessory.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/R3iobJA.jpeg&quot;,&quot;https://i.imgur.com/Wv2KTsf.jpeg&quot;,&quot;https://i.imgur.com/76HAxcA.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:10,&quot;title&quot;:&quot;Classic Blue Baseball Cap&quot;,&quot;slug&quot;:&quot;classic-blue-baseball-cap&quot;,&quot;price&quot;:86,&quot;description&quot;:&quot;Top off your casual look with our Classic Blue Baseball Cap, made from high-quality materials for lasting comfort. Featuring a timeless six-panel design with a pre-curved visor, this adjustable cap offers both style and practicality for everyday wear.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/wXuQ7bm.jpeg&quot;,&quot;https://i.imgur.com/BZrIEmb.jpeg&quot;,&quot;https://i.imgur.com/KcT6BE0.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:11,&quot;title&quot;:&quot;Classic Red Baseball Cap&quot;,&quot;slug&quot;:&quot;classic-red-baseball-cap&quot;,&quot;price&quot;:35,&quot;description&quot;:&quot;Elevate your casual wardrobe with this timeless red baseball cap. Crafted from durable fabric, it features a comfortable fit with an adjustable strap at the back, ensuring one size fits all. Perfect for sunny days or adding a sporty touch to your outfit.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/cBuLvBi.jpeg&quot;,&quot;https://i.imgur.com/N1GkCIR.jpeg&quot;,&quot;https://i.imgur.com/kKc9A5p.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:12,&quot;title&quot;:&quot;Classic Black Baseball Cap&quot;,&quot;slug&quot;:&quot;classic-black-baseball-cap&quot;,&quot;price&quot;:58,&quot;description&quot;:&quot;Elevate your casual wear with this timeless black baseball cap. Made with high-quality, breathable fabric, it features an adjustable strap for the perfect fit. Whether you’re out for a jog or just running errands, this cap adds a touch of style to any outfit.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/KeqG6r4.jpeg&quot;,&quot;https://i.imgur.com/xGQOw3p.jpeg&quot;,&quot;https://i.imgur.com/oO5OUjb.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:13,&quot;title&quot;:&quot;Classic Olive Chino Shorts&quot;,&quot;slug&quot;:&quot;classic-olive-chino-shorts&quot;,&quot;price&quot;:84,&quot;description&quot;:&quot;Elevate your casual wardrobe with these classic olive chino shorts. Designed for comfort and versatility, they feature a smooth waistband, practical pockets, and a tailored fit that makes them perfect for both relaxed weekends and smart-casual occasions. The durable fabric ensures they hold up throughout your daily activities while maintaining a stylish look.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/UsFIvYs.jpeg&quot;,&quot;https://i.imgur.com/YIq57b6.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:14,&quot;title&quot;:&quot;Classic High-Waisted Athletic Shorts&quot;,&quot;slug&quot;:&quot;classic-high-waisted-athletic-shorts&quot;,&quot;price&quot;:43,&quot;description&quot;:&quot;Stay comfortable and stylish with our Classic High-Waisted Athletic Shorts. Designed for optimal movement and versatility, these shorts are a must-have for your workout wardrobe. Featuring a figure-flattering high waist, breathable fabric, and a secure fit that ensures they stay in place during any activity, these shorts are perfect for the gym, running, or even just casual wear.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/eGOUveI.jpeg&quot;,&quot;https://i.imgur.com/UcsGO7E.jpeg&quot;,&quot;https://i.imgur.com/NLn4e7S.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:15,&quot;title&quot;:&quot;Classic White Crew Neck T-Shirt&quot;,&quot;slug&quot;:&quot;classic-white-crew-neck-t-shirt&quot;,&quot;price&quot;:39,&quot;description&quot;:&quot;Elevate your basics with this versatile white crew neck tee. Made from a soft, breathable cotton blend, it offers both comfort and durability. Its sleek, timeless design ensures it pairs well with virtually any outfit. Ideal for layering or wearing on its own, this t-shirt is a must-have staple for every wardrobe.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/axsyGpD.jpeg&quot;,&quot;https://i.imgur.com/T8oq9X2.jpeg&quot;,&quot;https://i.imgur.com/J6MinJn.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:16,&quot;title&quot;:&quot;Classic White Tee - Timeless Style and Comfort&quot;,&quot;slug&quot;:&quot;classic-white-tee-timeless-style-and-comfort&quot;,&quot;price&quot;:73,&quot;description&quot;:&quot;Elevate your everyday wardrobe with our Classic White Tee. Crafted from premium soft cotton material, this versatile t-shirt combines comfort with durability, perfect for daily wear. Featuring a relaxed, unisex fit that flatters every body type, it&#39;s a staple piece for any casual ensemble. Easy to care for and machine washable, this white tee retains its shape and softness wash after wash. Pair it with your favorite jeans or layer it under a jacket for a smart look.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/Y54Bt8J.jpeg&quot;,&quot;https://i.imgur.com/SZPDSgy.jpeg&quot;,&quot;https://i.imgur.com/sJv4Xx0.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:17,&quot;title&quot;:&quot;Classic Black T-Shirt&quot;,&quot;slug&quot;:&quot;classic-black-t-shirt&quot;,&quot;price&quot;:35,&quot;description&quot;:&quot;Elevate your everyday style with our Classic Black T-Shirt. This staple piece is crafted from soft, breathable cotton for all-day comfort. Its versatile design features a classic crew neck and short sleeves, making it perfect for layering or wearing on its own. Durable and easy to care for, it&#39;s sure to become a favorite in your wardrobe.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://i.imgur.com/9DqEOV5.jpeg&quot;,&quot;https://i.imgur.com/ae0AEYn.jpeg&quot;,&quot;https://i.imgur.com/mZ4rUjj.jpeg&quot;],&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;},{&quot;id&quot;:55,&quot;title&quot;:&quot;Mankike&quot;,&quot;slug&quot;:&quot;mankike&quot;,&quot;price&quot;:10,&quot;description&quot;:&quot;Byron Miguel&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://placehold.co/600x400&quot;],&quot;creationAt&quot;:&quot;2026-06-05T21:22:50.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:22:50.000Z&quot;},{&quot;id&quot;:61,&quot;title&quot;:&quot;Phones&quot;,&quot;slug&quot;:&quot;phones&quot;,&quot;price&quot;:56,&quot;description&quot;:&quot;sell&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://placeimg.com/640/480/any&quot;],&quot;creationAt&quot;:&quot;2026-06-06T02:10:24.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T02:10:24.000Z&quot;},{&quot;id&quot;:65,&quot;title&quot;:&quot;Xiaomi PocoPhone F3&quot;,&quot;slug&quot;:&quot;xiaomi-pocophone-f3&quot;,&quot;price&quot;:400,&quot;description&quot;:&quot;A phone cheaper capable of run demanding tasks quickly and respond faster your instruction. This phone is made for you.&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://www.lanacion.com.ar/tecnologia/poco-x3-pro-y-poco-f3-dos-nuevos-smartphones-de-alta-gama-y-bajo-precio-nid22032021/&quot;],&quot;creationAt&quot;:&quot;2026-06-06T03:15:45.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T03:15:45.000Z&quot;},{&quot;id&quot;:66,&quot;title&quot;:&quot;Xiaomi Mi12&quot;,&quot;slug&quot;:&quot;xiaomi-mi12&quot;,&quot;price&quot;:300,&quot;description&quot;:&quot;Xiaomi is better than Samsung at moment to offer price-quialty phone to customers&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://imgs.search.brave.com/X2yDjlGD5QqdhVtAg0Y2Fm5opm8qWCn5WzslXemiejQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/YW5kcm9pZGF1dGhv/cml0eS5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMjIvMDMv/WGlhb21pLTEyLVBy/by1yZWFyLXBhbmVs/LWluLWhhbmQtYW5n/bGVkLmpwZw&quot;],&quot;creationAt&quot;:&quot;2026-06-06T03:21:50.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T03:21:50.000Z&quot;},{&quot;id&quot;:70,&quot;title&quot;:&quot;Karate Test Product&quot;,&quot;slug&quot;:&quot;karate-test-product&quot;,&quot;price&quot;:99,&quot;description&quot;:&quot;Producto creado por prueba automatizada con Karate&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://placeimg.com/640/480/tech&quot;],&quot;creationAt&quot;:&quot;2026-06-06T03:42:46.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T03:42:46.000Z&quot;},{&quot;id&quot;:86,&quot;title&quot;:&quot;Prod QA 1780719177109&quot;,&quot;slug&quot;:&quot;prod-qa-1780719177109&quot;,&quot;price&quot;:99,&quot;description&quot;:&quot;producto de prueba&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://placeimg.com/640/480/tech&quot;],&quot;creationAt&quot;:&quot;2026-06-06T04:12:57.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:12:57.000Z&quot;},{&quot;id&quot;:87,&quot;title&quot;:&quot;Prod Upd 1780719177815&quot;,&quot;slug&quot;:&quot;prod-upd-1780719177815&quot;,&quot;price&quot;:150,&quot;description&quot;:&quot;desc actualizada&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Celulares&quot;,&quot;slug&quot;:&quot;celulares&quot;,&quot;image&quot;:&quot;https://media.ambito.com/p/117087d3af37f392da1e83fbbb2fbe47/adjuntos/239/imagenes/040/084/0040084397/celularesjpg.jpg&quot;,&quot;creationAt&quot;:&quot;2026-06-05T20:24:33.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-05T21:49:22.000Z&quot;},&quot;images&quot;:[&quot;https://placeimg.com/640/480/tech&quot;],&quot;creationAt&quot;:&quot;2026-06-06T04:12:58.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:12:59.000Z&quot;}]
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.50">
+      <div class="step-ref passed">50</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.51">
+      <div class="step-ref passed">51</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response == &#39;#[]&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[5:54]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">post</a><a class="badge badge-primary" href="karate-tags.html">categories</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[5:54]</span>
+                <span class="scenario-name">crear categoria con nombre unico</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>1034</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[5:54]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[5:54]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5">23:25:58.814 karate.env = test 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[5:54]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categorySchema = read(&#39;classpath:schemas/category-schema.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[5:54]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categoryData = read(&#39;classpath:data/category.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.55">
+      <div class="step-ref passed">55</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def ts = java.lang.System.currentTimeMillis()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">162</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.56">
+      <div class="step-ref passed">56</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def uniqueName = &#39;Cat QA &#39; + ts</span>
+      </div>
+    </div>
+    <div class="time-cell passed">5</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.57">
+      <div class="step-ref passed">57</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def payload = { name: &#39;#(uniqueName)&#39;, image: &#39;https://placeimg.com/640/480/cats&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">7</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.58">
+      <div class="step-ref passed">58</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/categories&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.59">
+      <div class="step-ref passed">59</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request payload</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.60">
+      <div class="step-ref passed">60</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method POST</span>
+      </div>
+    </div>
+    <div class="time-cell passed">848</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.60">23:25:59.381 request:
+1 &gt; POST https://api.escuelajs.co/api/v1/categories
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 80
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;name&quot;:&quot;Cat QA 1780719958973&quot;,&quot;image&quot;:&quot;https:\/\/placeimg.com\/640\/480\/cats&quot;}
+
+23:25:59.848 response time in milliseconds: 465
+1 &lt; 201
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 192
+1 &lt; Content-Security-Policy: script-src &#39;self&#39; &#39;unsafe-inline&#39; https://cdn.jsdelivr.net;img-src &#39;self&#39; data: https://cdn.jsdelivr.net;default-src &#39;self&#39;;base-uri &#39;self&#39;;font-src &#39;self&#39; https: data:;form-action &#39;self&#39;;frame-ancestors &#39;self&#39;;object-src &#39;none&#39;;script-src-attr &#39;none&#39;;style-src &#39;self&#39; https: &#39;unsafe-inline&#39;;upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:26:00 GMT
+1 &lt; Etag: W/&quot;c0-ZJW8qcdbvMEzrxB4k/MMeRQe1aI&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=Omx9%2BSJ7xAW73A%2FVO9Bl%2BbwS6EiiXsSIj7RxhyiYkWE%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780719959&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=Omx9%2BSJ7xAW73A%2FVO9Bl%2BbwS6EiiXsSIj7RxhyiYkWE%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780719959&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+{&quot;id&quot;:34,&quot;name&quot;:&quot;Cat QA 1780719958973&quot;,&quot;slug&quot;:&quot;cat-qa-1780719958973&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.61">
+      <div class="step-ref passed">61</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 201</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.62">
+      <div class="step-ref passed">62</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response == categorySchema</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.63">
+      <div class="step-ref passed">63</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response.name == uniqueName</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.64">
+      <div class="step-ref passed">64</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response.id == &#39;#number&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.65">
+      <div class="step-ref passed">65</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def createdCategoryId = response.id</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[6:68]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">categories</a><a class="badge badge-primary" href="karate-tags.html">put</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[6:68]</span>
+                <span class="scenario-name">actualizar categoria creada dinamicamente</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>2595</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[6:68]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[6:68]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5">23:25:58.853 karate.env = test 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[6:68]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categorySchema = read(&#39;classpath:schemas/category-schema.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">188</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[6:68]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categoryData = read(&#39;classpath:data/category.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">167</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.69">
+      <div class="step-ref passed">69</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def ts = java.lang.System.currentTimeMillis()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">31</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.70">
+      <div class="step-ref passed">70</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def uniqueName = &#39;Cat Put &#39; + ts</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.71">
+      <div class="step-ref passed">71</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def payload = { name: &#39;#(uniqueName)&#39;, image: &#39;https://placeimg.com/640/480/cats&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.72">
+      <div class="step-ref passed">72</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/categories&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.73">
+      <div class="step-ref passed">73</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request payload</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.74">
+      <div class="step-ref passed">74</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method POST</span>
+      </div>
+    </div>
+    <div class="time-cell passed">816</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.74">23:25:59.410 request:
+1 &gt; POST https://api.escuelajs.co/api/v1/categories
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 81
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;name&quot;:&quot;Cat Put 1780719959242&quot;,&quot;image&quot;:&quot;https:\/\/placeimg.com\/640\/480\/cats&quot;}
+
+23:26:00.062 response time in milliseconds: 650
+1 &lt; 201
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 194
+1 &lt; Content-Security-Policy: script-src &#39;self&#39; &#39;unsafe-inline&#39; https://cdn.jsdelivr.net;img-src &#39;self&#39; data: https://cdn.jsdelivr.net;default-src &#39;self&#39;;base-uri &#39;self&#39;;font-src &#39;self&#39; https: data:;form-action &#39;self&#39;;frame-ancestors &#39;self&#39;;object-src &#39;none&#39;;script-src-attr &#39;none&#39;;style-src &#39;self&#39; https: &#39;unsafe-inline&#39;;upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:26:00 GMT
+1 &lt; Etag: W/&quot;c2-RRmQV6aXut70+uhZuum045q/APA&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=Omx9%2BSJ7xAW73A%2FVO9Bl%2BbwS6EiiXsSIj7RxhyiYkWE%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780719959&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=Omx9%2BSJ7xAW73A%2FVO9Bl%2BbwS6EiiXsSIj7RxhyiYkWE%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780719959&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+{&quot;id&quot;:35,&quot;name&quot;:&quot;Cat Put 1780719959242&quot;,&quot;slug&quot;:&quot;cat-put-1780719959242&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.75">
+      <div class="step-ref passed">75</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 201</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.76">
+      <div class="step-ref passed">76</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categoryId = response.id</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.78">
+      <div class="step-ref passed">78</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def updatedName = &#39;Cat Upd &#39; + ts</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.79">
+      <div class="step-ref passed">79</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/categories/&#39; + categoryId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.80">
+      <div class="step-ref passed">80</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request { name: &#39;#(updatedName)&#39;, image: &#39;https://placeimg.com/640/480/cats&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.81">
+      <div class="step-ref passed">81</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method PUT</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1379</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.81">23:26:00.075 request:
+2 &gt; PUT https://api.escuelajs.co/api/v1/categories/35
+2 &gt; Content-Type: application/json; charset=UTF-8
+2 &gt; Content-Length: 81
+2 &gt; Host: api.escuelajs.co
+2 &gt; Connection: Keep-Alive
+2 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+2 &gt; Accept-Encoding: gzip,deflate
+{&quot;name&quot;:&quot;Cat Upd 1780719959242&quot;,&quot;image&quot;:&quot;https:\/\/placeimg.com\/640\/480\/cats&quot;}
+
+23:26:01.451 response time in milliseconds: 1374
+2 &lt; 200
+2 &lt; Access-Control-Allow-Origin: *
+2 &lt; Content-Length: 194
+2 &lt; Content-Security-Policy: script-src &#39;self&#39; &#39;unsafe-inline&#39; https://cdn.jsdelivr.net;img-src &#39;self&#39; data: https://cdn.jsdelivr.net;default-src &#39;self&#39;;base-uri &#39;self&#39;;font-src &#39;self&#39; https: data:;form-action &#39;self&#39;;frame-ancestors &#39;self&#39;;object-src &#39;none&#39;;script-src-attr &#39;none&#39;;style-src &#39;self&#39; https: &#39;unsafe-inline&#39;;upgrade-insecure-requests
+2 &lt; Content-Type: application/json; charset=utf-8
+2 &lt; Cross-Origin-Opener-Policy: same-origin
+2 &lt; Cross-Origin-Resource-Policy: same-origin
+2 &lt; Date: Sat, 06 Jun 2026 04:26:01 GMT
+2 &lt; Etag: W/&quot;c2-B+4mA+UXFgX7EE5ybtO1gIVDmyg&quot;
+2 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+2 &lt; Origin-Agent-Cluster: ?1
+2 &lt; Referrer-Policy: no-referrer
+2 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=kN0G2CLGaJtMkSgWWjVE0xCt77zRjpi2cBo8sZTM8j8%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780719960&quot;}],&quot;max_age&quot;:3600}
+2 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=kN0G2CLGaJtMkSgWWjVE0xCt77zRjpi2cBo8sZTM8j8%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780719960&quot;
+2 &lt; Server: Heroku
+2 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+2 &lt; Via: 1.1 heroku-router
+2 &lt; X-Content-Type-Options: nosniff
+2 &lt; X-Dns-Prefetch-Control: off
+2 &lt; X-Download-Options: noopen
+2 &lt; X-Frame-Options: SAMEORIGIN
+2 &lt; X-Permitted-Cross-Domain-Policies: none
+2 &lt; X-Xss-Protection: 0
+{&quot;id&quot;:35,&quot;name&quot;:&quot;Cat Upd 1780719959242&quot;,&quot;slug&quot;:&quot;cat-upd-1780719959242&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:26:00.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:26:01.000Z&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.82">
+      <div class="step-ref passed">82</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.83">
+      <div class="step-ref passed">83</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response.id == categoryId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.84">
+      <div class="step-ref passed">84</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response.name == updatedName</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[7:87]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">categories</a><a class="badge badge-primary" href="karate-tags.html">delete</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[7:87]</span>
+                <span class="scenario-name">borrar categoria nueva</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>892</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[7:87]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[7:87]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5">23:25:59.316 karate.env = test 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[7:87]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categorySchema = read(&#39;classpath:schemas/category-schema.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[7:87]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categoryData = read(&#39;classpath:data/category.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">6</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.88">
+      <div class="step-ref passed">88</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def ts = java.lang.System.currentTimeMillis()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">28</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.89">
+      <div class="step-ref passed">89</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def uniqueName = &#39;Cat Del &#39; + ts</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.90">
+      <div class="step-ref passed">90</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def payload = { name: &#39;#(uniqueName)&#39;, image: &#39;https://placeimg.com/640/480/cats&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.91">
+      <div class="step-ref passed">91</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/categories&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.92">
+      <div class="step-ref passed">92</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request payload</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.93">
+      <div class="step-ref passed">93</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method POST</span>
+      </div>
+    </div>
+    <div class="time-cell passed">466</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.93">23:25:59.383 request:
+1 &gt; POST https://api.escuelajs.co/api/v1/categories
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 81
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;name&quot;:&quot;Cat Del 1780719959364&quot;,&quot;image&quot;:&quot;https:\/\/placeimg.com\/640\/480\/cats&quot;}
+
+23:25:59.837 response time in milliseconds: 451
+1 &lt; 201
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 194
+1 &lt; Content-Security-Policy: script-src &#39;self&#39; &#39;unsafe-inline&#39; https://cdn.jsdelivr.net;img-src &#39;self&#39; data: https://cdn.jsdelivr.net;default-src &#39;self&#39;;base-uri &#39;self&#39;;font-src &#39;self&#39; https: data:;form-action &#39;self&#39;;frame-ancestors &#39;self&#39;;object-src &#39;none&#39;;script-src-attr &#39;none&#39;;style-src &#39;self&#39; https: &#39;unsafe-inline&#39;;upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:25:59 GMT
+1 &lt; Etag: W/&quot;c2-VNU+/Bp2WdND87IxSboh70xBfLY&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=Omx9%2BSJ7xAW73A%2FVO9Bl%2BbwS6EiiXsSIj7RxhyiYkWE%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780719959&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=Omx9%2BSJ7xAW73A%2FVO9Bl%2BbwS6EiiXsSIj7RxhyiYkWE%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780719959&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+{&quot;id&quot;:33,&quot;name&quot;:&quot;Cat Del 1780719959364&quot;,&quot;slug&quot;:&quot;cat-del-1780719959364&quot;,&quot;image&quot;:&quot;https://placeimg.com/640/480/cats&quot;,&quot;creationAt&quot;:&quot;2026-06-06T04:25:59.000Z&quot;,&quot;updatedAt&quot;:&quot;2026-06-06T04:25:59.000Z&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.94">
+      <div class="step-ref passed">94</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 201</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.95">
+      <div class="step-ref passed">95</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categoryId = response.id</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.97">
+      <div class="step-ref passed">97</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/categories/&#39; + categoryId</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.98">
+      <div class="step-ref passed">98</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method DELETE</span>
+      </div>
+    </div>
+    <div class="time-cell passed">377</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.98">23:25:59.845 request:
+2 &gt; DELETE https://api.escuelajs.co/api/v1/categories/33
+2 &gt; Host: api.escuelajs.co
+2 &gt; Connection: Keep-Alive
+2 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+2 &gt; Accept-Encoding: gzip,deflate
+
+
+23:26:00.215 response time in milliseconds: 368
+2 &lt; 200
+2 &lt; Access-Control-Allow-Origin: *
+2 &lt; Content-Length: 4
+2 &lt; Content-Security-Policy: script-src &#39;self&#39; &#39;unsafe-inline&#39; https://cdn.jsdelivr.net;img-src &#39;self&#39; data: https://cdn.jsdelivr.net;default-src &#39;self&#39;;base-uri &#39;self&#39;;font-src &#39;self&#39; https: data:;form-action &#39;self&#39;;frame-ancestors &#39;self&#39;;object-src &#39;none&#39;;script-src-attr &#39;none&#39;;style-src &#39;self&#39; https: &#39;unsafe-inline&#39;;upgrade-insecure-requests
+2 &lt; Content-Type: text/html; charset=utf-8
+2 &lt; Cross-Origin-Opener-Policy: same-origin
+2 &lt; Cross-Origin-Resource-Policy: same-origin
+2 &lt; Date: Sat, 06 Jun 2026 04:26:00 GMT
+2 &lt; Etag: W/&quot;4-X/5TO4MPCKAyY0ipFgr6/IraRNs&quot;
+2 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+2 &lt; Origin-Agent-Cluster: ?1
+2 &lt; Referrer-Policy: no-referrer
+2 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=kN0G2CLGaJtMkSgWWjVE0xCt77zRjpi2cBo8sZTM8j8%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780719960&quot;}],&quot;max_age&quot;:3600}
+2 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=kN0G2CLGaJtMkSgWWjVE0xCt77zRjpi2cBo8sZTM8j8%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780719960&quot;
+2 &lt; Server: Heroku
+2 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+2 &lt; Via: 1.1 heroku-router
+2 &lt; X-Content-Type-Options: nosniff
+2 &lt; X-Dns-Prefetch-Control: off
+2 &lt; X-Download-Options: noopen
+2 &lt; X-Frame-Options: SAMEORIGIN
+2 &lt; X-Permitted-Cross-Domain-Policies: none
+2 &lt; X-Xss-Protection: 0
+true
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.99">
+      <div class="step-ref passed">99</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[8:102]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">negative</a><a class="badge badge-primary" href="karate-tags.html">categories</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[8:102]</span>
+                <span class="scenario-name">error al pedir categoria que no existe</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>273</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[8:102]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[8:102]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5">23:25:59.346 karate.env = test 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[8:102]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categorySchema = read(&#39;classpath:schemas/category-schema.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[8:102]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categoryData = read(&#39;classpath:data/category.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.103">
+      <div class="step-ref passed">103</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/categories/99999999&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.104">
+      <div class="step-ref passed">104</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">266</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.104">23:25:59.362 request:
+1 &gt; GET https://api.escuelajs.co/api/v1/categories/99999999
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+23:25:59.621 response time in milliseconds: 259
+1 &lt; 400
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 202
+1 &lt; Content-Security-Policy: script-src &#39;self&#39; &#39;unsafe-inline&#39; https://cdn.jsdelivr.net;img-src &#39;self&#39; data: https://cdn.jsdelivr.net;default-src &#39;self&#39;;base-uri &#39;self&#39;;font-src &#39;self&#39; https: data:;form-action &#39;self&#39;;frame-ancestors &#39;self&#39;;object-src &#39;none&#39;;script-src-attr &#39;none&#39;;style-src &#39;self&#39; https: &#39;unsafe-inline&#39;;upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:25:59 GMT
+1 &lt; Etag: W/&quot;ca-f+9QqtW1vrgxxpusjQX56PY044s&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=Omx9%2BSJ7xAW73A%2FVO9Bl%2BbwS6EiiXsSIj7RxhyiYkWE%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780719959&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=Omx9%2BSJ7xAW73A%2FVO9Bl%2BbwS6EiiXsSIj7RxhyiYkWE%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780719959&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+{&quot;path&quot;:&quot;/api/v1/categories/99999999&quot;,&quot;timestamp&quot;:&quot;2026-06-06T04:25:59.782Z&quot;,&quot;name&quot;:&quot;EntityNotFoundError&quot;,&quot;message&quot;:&quot;Could not find any entity of type \&quot;Category\&quot; matching: {\n    \&quot;id\&quot;: 99999999\n}&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.105">
+      <div class="step-ref passed">105</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 400</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[9:108]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">negative</a><a class="badge badge-primary" href="karate-tags.html">categories</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[9:108]</span>
+                <span class="scenario-name">error 500 si mando post sin body a categorias</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>340</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[9:108]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[9:108]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5">23:25:59.635 karate.env = test 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[9:108]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categorySchema = read(&#39;classpath:schemas/category-schema.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[9:108]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def categoryData = read(&#39;classpath:data/category.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.109">
+      <div class="step-ref passed">109</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/categories&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.110">
+      <div class="step-ref passed">110</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request {}</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.111">
+      <div class="step-ref passed">111</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method POST</span>
+      </div>
+    </div>
+    <div class="time-cell passed">335</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.111">23:25:59.644 request:
+1 &gt; POST https://api.escuelajs.co/api/v1/categories
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 2
+1 &gt; Host: api.escuelajs.co
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+{}
+
+23:25:59.977 response time in milliseconds: 331
+1 &lt; 500
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Content-Length: 52
+1 &lt; Content-Security-Policy: script-src &#39;self&#39; &#39;unsafe-inline&#39; https://cdn.jsdelivr.net;img-src &#39;self&#39; data: https://cdn.jsdelivr.net;default-src &#39;self&#39;;base-uri &#39;self&#39;;font-src &#39;self&#39; https: data:;form-action &#39;self&#39;;frame-ancestors &#39;self&#39;;object-src &#39;none&#39;;script-src-attr &#39;none&#39;;style-src &#39;self&#39; https: &#39;unsafe-inline&#39;;upgrade-insecure-requests
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Cross-Origin-Opener-Policy: same-origin
+1 &lt; Cross-Origin-Resource-Policy: same-origin
+1 &lt; Date: Sat, 06 Jun 2026 04:26:00 GMT
+1 &lt; Etag: W/&quot;34-rlKccw1E+/fV8niQk4oFitDfPro&quot;
+1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
+1 &lt; Origin-Agent-Cluster: ?1
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=kN0G2CLGaJtMkSgWWjVE0xCt77zRjpi2cBo8sZTM8j8%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1780719960&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=kN0G2CLGaJtMkSgWWjVE0xCt77zRjpi2cBo8sZTM8j8%3D&amp;sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&amp;ts=1780719960&quot;
+1 &lt; Server: Heroku
+1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
+1 &lt; Via: 1.1 heroku-router
+1 &lt; X-Content-Type-Options: nosniff
+1 &lt; X-Dns-Prefetch-Control: off
+1 &lt; X-Download-Options: noopen
+1 &lt; X-Frame-Options: SAMEORIGIN
+1 &lt; X-Permitted-Cross-Domain-Policies: none
+1 &lt; X-Xss-Protection: 0
+{&quot;statusCode&quot;:500,&quot;message&quot;:&quot;Internal server error&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.112">
+      <div class="step-ref passed">112</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 500</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+

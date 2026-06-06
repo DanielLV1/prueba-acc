@@ -1,0 +1,16 @@
+{
+  "valid": {
+    "name": "Karate Test Category",
+    "image": "https://placeimg.com/640/480/cats"
+  },
+  "updated": {
+    "name": "Karate Category Updated"
+  },
+  "invalid_missing_name": {
+    "image": "https://placeimg.com/640/480/any"
+  },
+  "invalid_empty_name": {
+    "name": "",
+    "image": "https://placeimg.com/640/480/any"
+  }
+}
